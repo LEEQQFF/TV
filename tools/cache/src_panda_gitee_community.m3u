@@ -1,0 +1,59 @@
+#EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
+#EXTINF:-1 tvg-name="熊猫频道" tvg-logo="https://live.fanmingming.com/tv/熊猫频道.png",熊猫频道
+undefined
+#EXTINF:-1 tvg-name="都江堰青青" tvg-logo="https://live.fanmingming.com/tv/都江堰青青.png",都江堰青青
+http://gcalic.v.myalicdn.com/gc/xiongmao20_1/index.m3u8
+#EXTINF:-1 tvg-name="都江堰妃妃" tvg-logo="https://live.fanmingming.com/tv/都江堰妃妃.png",都江堰妃妃
+http://gcalic.v.myalicdn.com/gc/xiongmao13_1/index.m3u8
+#EXTINF:-1 tvg-name="都江堰娅祥" tvg-logo="https://live.fanmingming.com/tv/都江堰娅祥.png",都江堰娅祥
+http://gcalic.v.myalicdn.com/gc/xiongmao15_1/index.m3u8
+#EXTINF:-1 tvg-name="都江堰瑞瑞" tvg-logo="https://live.fanmingming.com/tv/都江堰瑞瑞.png",都江堰瑞瑞
+http://gcalic.v.myalicdn.com/gc/xiongmao11_1/index.m3u8
+#EXTINF:-1 tvg-name="都江堰英英" tvg-logo="https://live.fanmingming.com/tv/都江堰英英.png",都江堰英英
+http://gcalic.v.myalicdn.com/gc/xiongmao16_1/index.m3u8
+#EXTINF:-1 tvg-name="都江堰壹壹玖玖" tvg-logo="https://live.fanmingming.com/tv/都江堰壹壹玖玖.png",都江堰壹壹玖玖
+http://gcalic.v.myalicdn.com/gc/xiongmao14_1/index.m3u8
+#EXTINF:-1 tvg-name="都江堰水秀" tvg-logo="https://live.fanmingming.com/tv/都江堰水秀.png",都江堰水秀
+http://gcalic.v.myalicdn.com/gc/xiongmao12_1/index.m3u8
+#EXTINF:-1 tvg-name="都江堰神树萍①" tvg-logo="https://live.fanmingming.com/tv/都江堰神树萍①.png",都江堰神树萍①
+http://gcalic.v.myalicdn.com/gc/xiongmao25_1/index.m3u8
+#EXTINF:-1 tvg-name="都江堰神树坪②" tvg-logo="https://live.fanmingming.com/tv/都江堰神树坪②.png",都江堰神树坪②
+http://gcalic.v.myalicdn.com/gc/xiongmao26_1/index.m3u8
+#EXTINF:-1 tvg-name="都江堰神树坪③" tvg-logo="https://live.fanmingming.com/tv/都江堰神树坪③.png",都江堰神树坪③
+http://gcalic.v.myalicdn.com/gc/xiongmao22_1/index.m3u8
+#EXTINF:-1 tvg-name="怡然②" tvg-logo="https://live.fanmingming.com/tv/怡然②.png",怡然②
+http://gcalic.v.myalicdn.com/gc/xiongmao18_1/index.m3u8
+#EXTINF:-1 tvg-name="基地幼年园①" tvg-logo="https://live.fanmingming.com/tv/基地幼年园①.png",基地幼年园①
+http://gcalic.v.myalicdn.com/gc/xiongmao03_1/index.m3u8
+#EXTINF:-1 tvg-name="基地幼年园②" tvg-logo="https://live.fanmingming.com/tv/基地幼年园②.png",基地幼年园②
+http://gcalic.v.myalicdn.com/gc/xiongmao04_1/index.m3u8
+#EXTINF:-1 tvg-name="基地母子园①" tvg-logo="https://live.fanmingming.com/tv/基地母子园①.png",基地母子园①
+http://gcalic.v.myalicdn.com/gc/xiongmao07_1/index.m3u8
+#EXTINF:-1 tvg-name="基地母子园②" tvg-logo="https://live.fanmingming.com/tv/基地母子园②.png",基地母子园②
+http://gcalic.v.myalicdn.com/gc/xiongmao08_1/index.m3u8
+#EXTINF:-1 tvg-name="基地幼儿园①" tvg-logo="https://live.fanmingming.com/tv/基地幼儿园①.png",基地幼儿园①
+http://gcalic.v.myalicdn.com/gc/xiongmao05_1/index.m3u8
+#EXTINF:-1 tvg-name="基地幼儿园②" tvg-logo="https://live.fanmingming.com/tv/基地幼儿园②.png",基地幼儿园②
+http://gcalic.v.myalicdn.com/gc/xiongmao06_1/index.m3u8
+#EXTINF:-1 tvg-name="基地成年园①" tvg-logo="https://live.fanmingming.com/tv/基地成年园①.png",基地成年园①
+http://gcalic.v.myalicdn.com/gc/xiongmao01_1/index.m3u8
+#EXTINF:-1 tvg-name="基地成年园②" tvg-logo="https://live.fanmingming.com/tv/基地成年园②.png",基地成年园②
+http://gcalic.v.myalicdn.com/gc/xiongmao02_1/index.m3u8
+#EXTINF:-1 tvg-name="基地别墅①" tvg-logo="https://live.fanmingming.com/tv/基地别墅①.png",基地别墅①
+http://gcalic.v.myalicdn.com/gc/xiongmao09_1/index.m3u8
+#EXTINF:-1 tvg-name="基地别墅①" tvg-logo="https://live.fanmingming.com/tv/基地别墅①.png",基地别墅①
+http://gccnchwc.v.cdn20.com/gc/xiongmao09_1.flv
+#EXTINF:-1 tvg-name="基地别墅②" tvg-logo="https://live.fanmingming.com/tv/基地别墅②.png",基地别墅②
+http://gcalic.v.myalicdn.com/gc/xiongmao10_1/index.m3u8
+#EXTINF:-1 tvg-name="核桃坪" tvg-logo="https://live.fanmingming.com/tv/核桃坪.png",核桃坪
+http://gcalic.v.myalicdn.com/gc/xiongmao19_1/index.m3u8
+#EXTINF:-1 tvg-name="卧龙臭水" tvg-logo="https://live.fanmingming.com/tv/卧龙臭水.png",卧龙臭水
+http://gcalic.v.myalicdn.com/gc/xiongmao17_1/index.m3u8
+#EXTINF:-1 tvg-name="大丰麋鹿" tvg-logo="https://live.fanmingming.com/tv/大丰麋鹿.png",大丰麋鹿
+http://gcalic.v.myalicdn.com/gc/xiongmao23_1/index.m3u8
+#EXTINF:-1 tvg-name="白马雪山" tvg-logo="https://live.fanmingming.com/tv/白马雪山.png",白马雪山
+http://gcalic.v.myalicdn.com/gc/xiongmao24_1/index.m3u8
+#EXTINF:-1 tvg-name="成都高清" tvg-logo="https://live.fanmingming.com/tv/成都高清.png",成都高清
+http://gcalic.v.myalicdn.com/gc/ipanda_1td/index.m3u8
+#EXTINF:-1 tvg-name="都江堰高清" tvg-logo="https://live.fanmingming.com/tv/都江堰高清.png",都江堰高清
+http://gcalic.v.myalicdn.com/gc/ipanda1000_1td/index.m3u8
