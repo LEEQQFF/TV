@@ -129,10 +129,10 @@
 网络,IHOT爱都市,IHOT爱都市,2,0,2,0,,ihot爱都市,c9f7c9c3ab
 网络,IHOT爱青春,IHOT爱青春,2,0,2,0,,ihot爱青春,550ffb3a14
 网络,iNews新闻台,iNews新闻台,1,0,1,0,,inews新闻台,90c856208f
-网络,ION,Chuxiong News Channel [Not 24/7],5,1,4,0,http://hwapi.yntv.net/ew265l/848y54.m3u8,ion,d630d5cc06
+网络,ION,Dubai One,4,1,3,0,http://hwapi.yntv.net/ew265l/848y54.m3u8,ion,1742568b4e
 网络,ION Plus,ION Plus,1,0,1,0,,ionplus,6a2c5b836f
 网络,IPTV4K,IPTV4K,1,0,1,0,,iptv4k,5e523393f5
-网络,J2,J2,3,0,3,0,,j2,cf67f54430
+网络,J2,J2,3,0,3,0,,j2,4bd9fcd659
 网络,JJ斗地主,JJ斗地主,1,0,1,0,,jj斗地主,cfda4bb0bc
 网络,JP1,JP1,1,0,1,0,,jp1,2c69e26ad1
 网络,KBS世界,KBS world,1,0,1,0,,kbs世界,4f256810d4
@@ -291,7 +291,7 @@
 网络,人在囧途之泰囧,人在囧途之泰囧,1,0,1,0,,人在囧途之泰囧,23307d1f85
 网络,人在囧途之港囧,人在囧途之港囧,1,0,1,0,,人在囧途之港囧,0c56779865
 网络,人文纪录,Documentary Humanities Channel (1080p),1,0,1,0,,人文纪录,4b2fc9466c
-网络,今日俄罗斯,BRTV Kaku Childrens Channel,13,2,11,0,https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8,今日俄罗斯,37db48d59f
+网络,今日俄罗斯,RT DE,13,2,11,0,https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8,今日俄罗斯,57e4df29f3
 网络,今日俄罗斯新闻,RT News,1,0,1,0,,今日俄罗斯新闻,063a514f2b
 网络,今日俄罗斯法语,RT Français,1,1,0,0,https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8,今日俄罗斯法语,031f570dbc
 网络,今日俄罗斯纪录,RT Documentary,2,2,0,0,https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8,今日俄罗斯纪录,c833cc7ba7
@@ -610,7 +610,7 @@
 网络,教育2台,教育2台,1,0,1,0,,教育2台,b9fba3dd00
 网络,教育3台,教育3台,2,0,2,0,,教育3台,e6ce8476f2
 网络,教育4台,教育4台,3,0,3,0,,教育4台,74873aa6a7
-网络,文化精品,CCTV-Culture of Quality SD (1080p),7,1,6,0,http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226981/index.m3u8,文化精品,f09fa176b9
+网络,文化精品,文化精品,7,1,6,0,http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226981/index.m3u8,文化精品,bada76107f
 网络,文物宝库,文物宝库,1,0,1,0,,文物宝库,7fd04be8b7
 网络,斗鱼港剧,斗鱼港剧,2,0,2,0,,斗鱼港剧,e18cb3540f
 网络,新三国,新三国,4,0,4,0,,新三国,5025f5a4dd
@@ -621,7 +621,7 @@
 网络,新白娘子传奇,新白娘子传奇,4,0,4,0,,新白娘子传奇,b7c79f2caa
 网络,新视觉,新视觉,8,1,7,0,http://120.76.248.139/live/bfgd/4200000249.m3u8,新视觉,6cff1c275a
 网络,新闻,央视新闻,1,0,1,0,,新闻,1040912316
-网络,新闻综合,新闻综合,2,0,2,0,,新闻综合,bb0c1401d5
+网络,新闻综合,新闻综合,2,0,2,0,,新闻综合,10faf9ae74
 网络,无上师电视台,无上师电视台,1,0,1,0,,无上师,06b7b2a470
 网络,无心法师,无心法师,1,0,1,0,,无心法师,1b33df3ee2
 网络,无线财经资讯台,无线财经资讯台 FHD,1,0,1,0,,无线财经资讯台,986c1a4edc
@@ -772,7 +772,7 @@
 网络,篮球资讯,篮球资讯 (576p),1,0,1,0,,篮球资讯,0d37a609e7
 网络,米虫影院,米虫影院,1,0,1,0,,米虫影院,7c96cefdd2
 网络,精品,央视精品,1,0,1,0,,精品,d27e635d79
-网络,精品体育,精品体育,4,3,1,0,https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8,精品体育,20f017ecfe
+网络,精品体育,精品体育,4,3,1,0,https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8,精品体育,c88657da3b
 网络,精品大剧,精品大剧,1,0,1,0,,精品大剧,5af79fea48
 网络,精品萌宠,精品萌宠,1,0,1,0,,精品萌宠,334dc69da4
 网络,精品记录,精品记录,1,0,1,0,,精品记录,fcb02d3b34

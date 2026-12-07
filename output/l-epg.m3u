@@ -49,13 +49,13 @@ http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 http://123.160.235.204:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="cctv5" tvg-name="CCTV-5" tvg-logo="https://live.fanmingming.cn/tv/CCTV5.png" group-title="央视",CCTV-5
 http://222.89.19.132:808/hls/5/index.m3u8
-#EXTINF:-1 tvg-id="cctv5+" tvg-name="CCTV-5+" tvg-logo="https://i.imgur.com/OK8mdJV.png" group-title="央视",CCTV-5+
+#EXTINF:-1 tvg-id="cctv5+" tvg-name="CCTV-5+" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="央视",CCTV-5+
 https://hlsliveali-cdn.ysp.cctv.cn/EBE61FDC1166B2EA8AB9B913565BE0F88CA61F0BF0C1FC9301F49840A502965FF34BDCBD264FE8BB5426E36FF9E5E8DD33849479BB71441118FA42ACC3A794325844A1A86A3F5D1F2C574D19561DD65458EE0AB151D3AAE0859C3B8EB83CC8E9DF91D770E43D209A5F526F8FF378E5865C6B0C2596B0034EE73E64285F806B98FD693C8267E1D7A6FAAD1D16CA974940EC897EB2FCBA609D3AE62A4D5906929D/2024078003.m3u8?from=player&svrtime=1796644799&pid=600001817&cdn=5506
-#EXTINF:-1 tvg-id="cctv5+" tvg-name="CCTV-5+" tvg-logo="https://i.imgur.com/OK8mdJV.png" group-title="央视",CCTV-5+
+#EXTINF:-1 tvg-id="cctv5+" tvg-name="CCTV-5+" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="央视",CCTV-5+
 https://bkhlsliveali-cdn.ysp.cctv.cn/EBE61FDC1166B2EA8AB9B913565BE0F88CA61F0BF0C1FC9301F49840A502965FF34BDCBD264FE8BB5426E36FF9E5E8DD33849479BB71441118FA42ACC3A794325844A1A86A3F5D1F2C574D19561DD65458EE0AB151D3AAE0859C3B8EB83CC8E9DF91D770E43D209A5F526F8FF378E5865C6B0C2596B0034EE73E64285F806B98FD693C8267E1D7A6FAAD1D16CA974940EC897EB2FCBA609D3AE62A4D5906929D/2024078003.m3u8?from=player&svrtime=1796644799&pid=600001817&cdn=5506
-#EXTINF:-1 tvg-id="cctv5+" tvg-name="CCTV-5+" tvg-logo="https://i.imgur.com/OK8mdJV.png" group-title="央视",CCTV-5+
+#EXTINF:-1 tvg-id="cctv5+" tvg-name="CCTV-5+" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="央视",CCTV-5+
 http://120.76.248.139/live/bfgd/4200000246.m3u8
-#EXTINF:-1 tvg-id="cctv5+" tvg-name="CCTV-5+" tvg-logo="https://i.imgur.com/OK8mdJV.png" group-title="央视",CCTV-5+
+#EXTINF:-1 tvg-id="cctv5+" tvg-name="CCTV-5+" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="央视",CCTV-5+
 http://120.198.95.220:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="cctv6" tvg-name="CCTV-6" tvg-logo="https://live.fanmingming.cn/tv/CCTV6.png" group-title="央视",CCTV-6
 https://mobileliveali-cdn.ysp.cctv.cn/ysp/39147CBC734A447B937227582FF10733C96A408AE1FE4CD1AE452003BA8E55BAA69F9CEBB7CB10CFE641E9FF54F9181CEDFA78E5B65C1DDC03491F874EE3941D35FBDEA9D9182846323C44CA89D529B1E2D41C4232FB4C89E733A067910449A0EF9FAE2BFB647F2B3D250A1E19511086BA8D16015B47DDABF2C88EB255114F4A4CD03C1F7A066753FAF8C21041E169253484B6E2B8ACE6B185B0A93656CA9AFD/2013693901_fhd.m3u8?svrtime=1796644800&pid=600108442&m3u8_with_time_tag=2&cdn=5205
@@ -207,10 +207,10 @@ https://outlivecloud-cdn.ysp.cctv.cn/CC5546CC4255CFD9C3AA88970749B208C2831182A3A
 https://news.cgtn.com/resource/live/french/cgtn-f.m3u8
 #EXTINF:-1 tvg-id="cgtn法语" tvg-name="CGTN法语" tvg-logo="https://live.fanmingming.cn/tv/CGTN法语.png" group-title="央视系列",CGTN法语
 https://live-dtocnc-cdn.ysp.cctv.cn/63F5AB3E810ABEBFBA41B6CD187D7448C8BB67C9D89ECB1AA15766D164644032290859D131F2E3F4A7A991AA9EB7875D21BB58F15C2EC99D904A76175D30C13E96B59A96A91909270FC2BC9524C9E53AEA7748E2F8E27CBD813B85E9EC8D606164F26E402F6EE9438954448A69226F37187983E49E299073856A57ACD3ECEF97DC22981DC684E6788B5651F2164C9A7587C2DE8DD23E611C185AE27DE6B61C38/2024181803.m3u8?from=player&svrtime=1795701110&pid=600084704&cdn=5505
-#EXTINF:-1 tvg-id="cgtn法语" tvg-name="CGTN法语" tvg-logo="https://live.fanmingming.cn/tv/CGTN法语.png" group-title="央视系列",CGTN法语
-https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="cgtn环球商务" tvg-name="CGTN环球商务" group-title="央视系列",CGTN环球商务
 https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
+#EXTINF:-1 tvg-id="cgtn纪录" tvg-name="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN纪录.png" group-title="央视系列",CGTN纪录
+https://outlivecloud-cdn.ysp.cctv.cn/D239F7226DD75124ABE182A1599BAB0840BB196599BAEAF80E24E798765D2323A3E1CE83BB6B99CE45550AE1C315CD32B2DFB3A7FF9B0A7C73F8F60DF92592D72E6B8F55314AE360769A3020AF530598016DAF7E581481BC6EC215139B9A4684E4B88D73F41E70863698B48F6B6F84BB77DDA2F54F734CC6F05F0681024A08A1CEDF687BAD59B4C0D6EBD019C9788A8800F65FD21BBC28E2098DEF654226CE1B/2024182303.m3u8?from=player&svrtime=1796651319&pid=600084781&cdn=5401
 #EXTINF:-1 tvg-id="cgtn纪录" tvg-name="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN纪录.png" group-title="央视系列",CGTN纪录
 https://outlivecloud-cdn.ysp.cctv.cn/E5398F3E51CC3844F5C5BD6D2C00B189067A9DFF39466200FED033E9958C226AD7FE7BE8D2C22CFA9F12612E0BC5F4D2FDADAB26CCC3137B950C0C5C157CEEF1D6C3F7C75EABE4415570D988CE509B9D6CEDC1A2E3287561FA6565336CB3A30251EFDB9D9C0A8DA1D270E260F99E60511D702814E6EB87ACB8EA4717F37886C3AEC0CC27CF9BB6E9A5501E51AC570DA9B5B68DD9925B494410BA6511A9CBEAAD/2024182303.m3u8?from=player&svrtime=1796645765&pid=600084781&cdn=5401
 #EXTINF:-1 tvg-id="cgtn纪录" tvg-name="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN纪录.png" group-title="央视系列",CGTN纪录
@@ -219,8 +219,8 @@ https://live-dtocnc-cdn.ysp.cctv.cn/44A00521180ECEB5D7A8BF889BC87CFA10DCDA5239DE
 https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 #EXTINF:-1 tvg-id="cgtn纪录" tvg-name="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN纪录.png" group-title="央视系列",CGTN纪录
 https://bkhlsliveali-cdn.ysp.cctv.cn/97AE5E4549FDDEBCD7E4F2E9B819BDD760022997FF3B9074990A7ABE4D58B9239F5F57C26B308C921E519228002A20B4D140CAEF2F7F9A8EE7D0E05005A41DE019F1DCCAFAD877D20D2162D524CFC19F12196D8360102D35B6ACD7734A1762D1436980C870E0F734D6A96531201DFAB36D9E9CD0C193974AC3665A854974BFC5DB615DF6A8E82D9C02F2B7C25198A85712DC1E8532F26FA3DBA48ADB62A13F97/2024182303.m3u8?from=player&svrtime=1795703570&pid=600084781&cdn=5506
-#EXTINF:-1 tvg-id="cgtn纪录" tvg-name="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN纪录.png" group-title="央视系列",CGTN纪录
-https://bkhlsliveali-cdn.ysp.cctv.cn/3E678BDF8653E210D18920B1EDB4C74909E5E76433ED98E89004AC5FCF08A808C8C664FD674CB532CADED1F135CF10772E6EB2A4CF680326AA1CB2C81EEF5DE308A0B4B4C0E7A08847B2E4E82EA732A05BD9DF02FB270A091F497E2BD8B351B993B1F20D4E42418FC0C20DEADB4DAF264B97A8813A2CE5078F9E31B1008810B2B013922B73F6B1375DCD7DA851EB3F87640F2566FCF443F5D9B43EF551291307/2024182303.m3u8?from=player&svrtime=1795707933&pid=600084781&cdn=5506
+#EXTINF:-1 tvg-id="cgtn西班牙语" tvg-name="CGTN西班牙语" tvg-logo="https://live.fanmingming.cn/tv/CGTN西语.png" group-title="央视系列",CGTN西班牙语
+https://outlivecloud-cdn.ysp.cctv.cn/E7B2CD218C2219918A8A385984252F6559212E2C8C7B758F2113BEDC26B4DC9B8375440F675A65F30F05FD3266204BFFA0C59D29C2638899D524ED16B8799EACB65F3456CED5B1F5D828317BB8FF30A6C6BCF18B0A407E9A798E65C112FDE9AE36617A4C07B608BDBD8771FF98B5D938857AB1BA7361CDD51EECF9AA9FAEF53644861A32C8AA10B1131D25B02E942875B4E9CDE339AEADFF8B0FF14CC39B3E84/2024182103.m3u8?from=player&svrtime=1796651319&pid=600084744&cdn=5401
 #EXTINF:-1 tvg-id="cgtn西班牙语" tvg-name="CGTN西班牙语" tvg-logo="https://live.fanmingming.cn/tv/CGTN西语.png" group-title="央视系列",CGTN西班牙语
 https://outlivecloud-cdn.ysp.cctv.cn/C0C6E4A9257583B412404BEB2D95D3EE10A0AA302A0529CA4B800A55AFFC24401E781B0F821FE5D230AEB2236FE9C90EA69C26A68731B70B4CE57586F292BB9081B7D33A1D5085087098EBE1818938036485B4EF9B7E7688EEF08D0C3C95D8DF3AC51C2F5C8EC370BBA12527BB5049CDEBC943E9174AB07F996B5B3EF8CACA0AC05E510925CE839E8CEE13D205201D82FF115DA9F231C3709C386EC8B377ACA5/2024182103.m3u8?from=player&svrtime=1796647034&pid=600084744&cdn=5401
 #EXTINF:-1 tvg-id="cgtn西班牙语" tvg-name="CGTN西班牙语" tvg-logo="https://live.fanmingming.cn/tv/CGTN西语.png" group-title="央视系列",CGTN西班牙语
@@ -241,15 +241,15 @@ https://bklive-dtocnc-cdn.ysp.cctv.cn/8899D3B66DEA1A1AE659F44BADA2CD58458A815F78
 https://bkhlsliveali-cdn.ysp.cctv.cn/5B0B297A43890B0AEAAA262BC3C0480DACDCA49E1376BE0169F0F2ECA3590C414837B36D9B47CEC665E8528B36A0459EB3173F5108021E6C341B38A739DDEA2904EE637A43840FB186AB60463F8E4B83626975319EC3F91371F23FB24A4F16DEF162E5E59905DD75E6A10C575044AF4B8335A39E42C3C4ABEC5437E8A1ECF2F08432BD6A9EB77F381678C0BE3EEA017CA52DB14EA9EF6F04D291AC8C026BAAFA/2024182003.m3u8?from=player&svrtime=1795701110&pid=600084782&cdn=5506
 #EXTINF:-1 tvg-id="cgtn阿拉伯语" tvg-name="CGTN阿拉伯语" tvg-logo="https://live.fanmingming.cn/tv/CGTN阿语.png" group-title="央视系列",CGTN阿拉伯语
 https://live-dtocnc-cdn.ysp.cctv.cn/825E521B66F51FA1AB88E631EC02923172A4C41FDC49C68674EF01B67468BF36695983EA5FCCE701261EC7E7C119A1A726028FD1D92A7B011F603A9624DA9E150EB5A0BE40E6EFDA2A6B4A8D04F26CFE0EBA46EDEA617DC3D6783DFD52D4BDE72C3383B3C80FF238B0C70881B54DCE2C79BA726B2C17CD8DB1EB9EC5BC103CCF78CE7892CA05299DF36AF040476B78CB1924EB4983D79863EAAC91E64CEECC1F/2024182003.m3u8?from=player&svrtime=1796133878&pid=600084782&cdn=5505
-#EXTINF:-1 tvg-id="chc动作电影" tvg-name="CHC动作电影" tvg-logo="https://i.imgur.com/AuiVcyh.png" group-title="央视系列",CHC动作电影
+#EXTINF:-1 tvg-id="chc动作电影" tvg-name="CHC动作电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CHC动作电影.png" group-title="央视系列",CHC动作电影
 http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
-#EXTINF:-1 tvg-id="chc动作电影" tvg-name="CHC动作电影" tvg-logo="https://i.imgur.com/AuiVcyh.png" group-title="央视系列",CHC动作电影
+#EXTINF:-1 tvg-id="chc动作电影" tvg-name="CHC动作电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CHC动作电影.png" group-title="央视系列",CHC动作电影
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226465/index.m3u8
-#EXTINF:-1 tvg-id="chc家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://i.imgur.com/AwBldBE.png" group-title="央视系列",CHC家庭影院
+#EXTINF:-1 tvg-id="chc家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CHC家庭影院.png" group-title="央视系列",CHC家庭影院
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226462/index.m3u8
 #EXTINF:-1 tvg-id="chc电影" tvg-name="CHC高清电影" tvg-logo="https://www.hualigs.cn/image/6153e31869354.jpg" group-title="央视系列",CHC高清电影
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226463/index.m3u8
-#EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="央视系列",世界地理
+#EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理" tvg-logo="https://www.xn--rgv465a.top/tvlogo/世界地理.png" group-title="央视系列",世界地理
 http://dassby.qqff.top:99/live/世界地理/index.m3u8
 #EXTINF:-1 tvg-id="中国教育1台" tvg-name="中国教育1台" tvg-logo="https://live.fanmingming.cn/tv/中国教育1台.png" group-title="央视系列",中国教育1台
 https://mobilelive-cnc-cdn.ysp.cctv.cn/ysp/1B7909F50E2830E16A28C94832F35273C57388AB51E141D778F23764B445608A5C2F86B33117B84BFFF3EC2788B857144E1066DE8B0A0DCD64F0890C3B7F6AFF9175A4CBFDFFF18A24DADA9E13C46163E94296A85CA8E6556483213F3A33B206BF9EA8C24B256853F7D4F81AE99BFBA28D49966D33A5BFBA1A84F8EA0A179ACCED41AABA04182D036FB09C198293FD9FBC82F26146F5510BCBF3E453B9877875/2022823801_fhd.m3u8?svrtime=1796644800&pid=600171827&m3u8_with_time_tag=2&cdn=5203
@@ -263,43 +263,43 @@ https://mobilelive-cnc-cdn.ysp.cctv.cn/ysp/869DFE05A5466F7311EF4A472F08DDF61038A
 https://bkmobilelive-cnc-cdn.ysp.cctv.cn/ysp/B3B76E71B192B5368F89D18A4FB05751EA14B2081D52D1FFBDBEFE69B125CF13A0D895BAC01C30C01075DA95A9AF1687B1D1179DE92CE8FE88DF172AA325F0A1E7DA492E5DAE9115B1B2930D828892E0EA15B2A8A43B9E9CCF229F2E6ED97ED0261A52D1EB277584BC69D7A3343BEBEA8C86361C81F90778D4DD6C40C7BC4DBE7E38795A04111F8202FB9D6FA61388D7F26926196D9635344D9A20C6580D3BF6/2022823801_fhd.m3u8?svrtime=1796651000&pid=600171827&m3u8_with_time_tag=2&cdn=5203
 #EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="https://live.fanmingming.cn/tv/优漫卡通.png" group-title="央视系列",优漫卡通
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225795/index.m3u8
-#EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="https://i.imgur.com/QlF96eS.png" group-title="央视系列",兵器科技
+#EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="https://www.xn--rgv465a.top/tvlogo/兵器科技.png" group-title="央视系列",兵器科技
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226975/index.m3u8
 #EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="央视系列",四海钓鱼
 http://120.76.248.139/live/bfgd/4200000229.m3u8
-#EXTINF:-1 tvg-id="女性时尚" tvg-name="女性时尚" tvg-logo="https://i.imgur.com/FVbP0aP.png" group-title="央视系列",女性时尚
+#EXTINF:-1 tvg-id="女性时尚" tvg-name="女性时尚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/女性时尚.png" group-title="央视系列",女性时尚
 http://dassby.qqff.top:99/live/女性时尚/index.m3u8
-#EXTINF:-1 tvg-id="女性时尚" tvg-name="女性时尚" tvg-logo="https://i.imgur.com/FVbP0aP.png" group-title="央视系列",女性时尚
+#EXTINF:-1 tvg-id="女性时尚" tvg-name="女性时尚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/女性时尚.png" group-title="央视系列",女性时尚
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226969/index.m3u8
-#EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="央视系列",怀旧剧场
+#EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/怀旧剧场.png" group-title="央视系列",怀旧剧场
 http://dassby.qqff.top:99/live/怀旧剧场/index.m3u8
-#EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="央视系列",怀旧剧场
+#EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/怀旧剧场.png" group-title="央视系列",怀旧剧场
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226972/index.m3u8
 #EXTINF:-1 tvg-id="电视指南" tvg-name="电视指南" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/cctv/CCTVdszn.png" group-title="央视系列",电视指南
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226987/index.m3u8
-#EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="https://i.imgur.com/eFxD3hq.png" group-title="央视系列",第一剧场
+#EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/第一剧场.png" group-title="央视系列",第一剧场
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226959/index.m3u8
-#EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="https://i.imgur.com/eFxD3hq.png" group-title="央视系列",第一剧场
+#EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/第一剧场.png" group-title="央视系列",第一剧场
 http://dassby.qqff.top:99/live/第一剧场/index.m3u8
 #EXTINF:-1 tvg-id="老故事" tvg-name="老故事" group-title="央视系列",老故事
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226236/index.m3u8
 #EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" tvg-logo="https://live.fanmingming.cn/tv/重温经典.png" group-title="央视系列",重温经典
 http://8.138.7.223/tv/cwjd.php
-#EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="央视系列",风云剧场
+#EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云剧场.png" group-title="央视系列",风云剧场
 http://dassby.qqff.top:99/live/风云剧场/index.m3u8
-#EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="央视系列",风云剧场
+#EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云剧场.png" group-title="央视系列",风云剧场
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226950/index.m3u8
-#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="央视系列",风云足球
+#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云足球.png" group-title="央视系列",风云足球
 http://dassby.qqff.top:99/live/风云足球/index.m3u8
-#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="央视系列",风云足球
+#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云足球.png" group-title="央视系列",风云足球
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226984/index.m3u8
-#EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="央视系列",风云音乐
+#EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云音乐.png" group-title="央视系列",风云音乐
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226953/index.m3u8
-#EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="央视系列",风云音乐
+#EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云音乐.png" group-title="央视系列",风云音乐
 http://dassby.qqff.top:99/live/风云音乐/index.m3u8
-#EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="央视系列",高尔夫网球
+#EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/高尔夫网球.png" group-title="央视系列",高尔夫网球
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226978/index.m3u8
-#EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="央视系列",高尔夫网球
+#EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/高尔夫网球.png" group-title="央视系列",高尔夫网球
 http://dassby.qqff.top:99/live/高尔夫网球/index.m3u8
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://live.fanmingming.cn/tv/三沙卫视.png" group-title="卫视",三沙卫视
 http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8
@@ -339,15 +339,15 @@ https://bklive-dtocnc-cdn.ysp.cctv.cn/B57A1FCBEACA21D7EA741866CC50718A5A25848ADB
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
 #EXTINF:-1 tvg-id="人间卫视" tvg-name="人间卫视" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/BLTV.png" group-title="卫视",人间卫视
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://i.imgur.com/Y4qxDqz.png" group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.cn/tv/兵团卫视.png" group-title="卫视",兵团卫视
 http://221.7.175.154:8445/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://i.imgur.com/Y4qxDqz.png" group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.cn/tv/兵团卫视.png" group-title="卫视",兵团卫视
 http://61.138.99.166:10080/hls/89/index.m3u8
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://i.imgur.com/Y4qxDqz.png" group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.cn/tv/兵团卫视.png" group-title="卫视",兵团卫视
 http://59.39.89.130:60901/tsfile/live/0125_9.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://i.imgur.com/Y4qxDqz.png" group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.cn/tv/兵团卫视.png" group-title="卫视",兵团卫视
 http://fuxin.yunjifei.top:999/tsfile/live/0115_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://i.imgur.com/Y4qxDqz.png" group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.cn/tv/兵团卫视.png" group-title="卫视",兵团卫视
 http://222.71.55.147:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://live.fanmingming.cn/tv/内蒙古卫视.png" group-title="卫视",内蒙古卫视
 https://outlivecloud-cdn.ysp.cctv.cn/8F5877D267EBE2755C48DE13A1372D1E772CF468DB780F92F59E06C39F781C0F8663F76C53FFF9349353519FA45DFE7AA14D9841668B52C5FF61B27A31DF41BDBC64C265219ED68F3B0D271D29B393EF95078E34FF0C9CD4B42E3ED4FD10E1F64290AD2552CD3349121595BD58DEE578F06E01D280CE3E2BD6EF6ABFB6CEB9BCB1E0BB263CE5FF19AC53909390B973A081A98A3770112A9C4A09F37D0F1088B1/2025561203.m3u8?from=player&svrtime=1796645767&pid=600190401&cdn=5401
@@ -383,9 +383,9 @@ https://bkoutlivecloud-cdn.ysp.cctv.cn/B053CB957A8604ABDD7B4A6DCF191E1B1835085A4
 https://bkhlsliveali-cdn.ysp.cctv.cn/954EA411C11164C051DDFEDF32300ED4B4D177ED34A641952E9452479569404E009A6A6D4CECC659557CC0C33FFA22DEC14211ECFAF277A95F6405B6FC175ACB10869359752F85698534D3945F9AE6EA4D9BE73F8A7EBA3057D99424C75F8B7E48D653C49CAEED4E520089E6D3646934E3BF8EE6CEA2C5813117ACE5C4400B5214C9AF2766537A5998096F508B41CF662A11B22769C4D0E1D98BBF75C397530E/2024052703.m3u8?from=player&svrtime=1796644800&pid=600002309&cdn=5506
 #EXTINF:-1 tvg-id="北京卫视4k" tvg-name="北京卫视4K" group-title="卫视",北京卫视4K
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227112/index.m3u8
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://i.imgur.com/vDwOXvz.png" group-title="卫视",厦门卫视
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="卫视",厦门卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226219/index.m3u8
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://i.imgur.com/vDwOXvz.png" group-title="卫视",厦门卫视
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="卫视",厦门卫视
 http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://live.fanmingming.cn/tv/吉林卫视.png" group-title="卫视",吉林卫视
 https://outlivecloud-cdn.ysp.cctv.cn/F2FE213511AD52ABEC719535AA1F05F4DE7A2C2CA2331C70CDE23BCBBAF014939B5C12780B48A3CA732B6DA974A77B6ECA487935A80C6FB057F7E99681554A043BBE8C169A72CC5A836CFF0BC1EB19C0CFCFF250D4DBAE6F967416FB1AF2A4ED3C3C82FB86C51F6EA9D14534654543E97D9843C8DD8C1A1227B24828AD1F69B7CFA7BB8C8F0D0100B4486B3BBE777954DB9ABA2911B57D6F208E32FC30FB6902/2025561503.m3u8?from=player&svrtime=1796647035&pid=600190405&cdn=5401
@@ -429,7 +429,7 @@ https://bkoutlivecloud-cdn.ysp.cctv.cn/764481B97BC485AD7F016E8B4E061C7A65112D118
 https://bkoutlivecloud-cdn.ysp.cctv.cn/D4BF528E323B0424C86D1313C3F06D07C9470061E53632A0440300C89E5FA666CA603DC5AF34B0B74723A771FC30FC3B65BA9D37636929B32ED62B52AE332424161C81FDB3C441F9A4440D1621D1ACA74264F5EB0E2F322BF73983785AE7E394408CDF3B7B5677E6835AF334E827EF65E98D2F2FD9796A3208FB1721613CE464BCAA62848B2A1D4E0DB0516FBEDA4B17A92592E9F061DAF711CB30979865E8D8/2025608503.m3u8?from=player&svrtime=1795721210&pid=600190737&cdn=5401
 #EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://i.imgur.com/EpTsFVu.png" group-title="卫视",安多卫视
 http://play.kankanlive.com/live/1711956137852982.m3u8
-#EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://i.imgur.com/EpTsFVu.png" group-title="卫视",安多卫视
+#EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/安多卫视.png" group-title="卫视",安多卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226228/index.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.cn/tv/安徽卫视.png" group-title="卫视",安徽卫视
 https://outlivecloud-cdn.ysp.cctv.cn/B7F226B883AD6AB65F2A4A435099F85E731F6165DD90A72A7C1EC7567CC628CC87AF0A2BD0494DE0B7431DA87B94CD543BE29A821A04BAB3F8886F5AB839D51F77FB09473D711265ED8132D2F2BD79D47A4C4177103B9E694A3C96D991EF6E80027160B6C5E3E6F1BA216A9DB607387D8346C91400F76D9782EED84811C6B6D5F7DB2953E0218B992C8E2C95481E07EC542417EAB1DD01494E1D49231925D2F1/2024171403.m3u8?from=player&svrtime=1796647035&pid=600002532&cdn=5401
@@ -457,7 +457,7 @@ https://outlivecloud-cdn.ysp.cctv.cn/CAFF0844EB675D57A65859803CFA03BA18CF4A3750B
 https://outlivecloud-cdn.ysp.cctv.cn/E39CC65B72071B6EE1694BF82BFCB1A25A5E02B261D0814ED6874B79EFD5E8B34D0A23018C0AB9B0ADB072DE4FAD2E4C98293BCCF345C8FA9DCE2F666D1A7908710DCAE5A0958B31E06FB1980AE724D2BE49DC745BBD196287F979F16EDDC627223F4E5EA5784CF00FF61CADCF10347A3A411FB9AA82C6BA1607471858C0B5EE6F7F29FD44929B0D1DEA45C4F58479360C8910BD29652C7D1FA80A9EADF37076/2025560803.m3u8?from=player&svrtime=1796651001&pid=600190407&cdn=5401
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://live.fanmingming.cn/tv/山西卫视.png" group-title="卫视",山西卫视
 https://bklive-dtocnc-cdn.ysp.cctv.cn/7110072C72517334B3539124CB1A8502AC2F89DC112BEFA02725F5A4295D26555EB0E73576702273783B7DBC6A15BBA7D55AF372771235F42A4174243B7AF6FCA6510EA639CAF2669DE30ABE2E5F99DECAD5685F223AF8498FA3EFF801E3845BCE3D32008D504560792E90FC59494FD96BAEE9AF30422EA73E8EFD01E37A2EDA4029D7711AD0A39A4E2E5ED50E0171512CD96CD812C749448DA875395D071FDF/2025560803.m3u8?from=player&svrtime=1795703859&pid=600190407&cdn=5505
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://live.fanmingming.cn/tv/山西卫视.png" group-title="卫视",山西卫视
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山西卫视.png" group-title="卫视",山西卫视
 https://outlivecloud-cdn.ysp.cctv.cn/993A45B76FA93C8D8BD2E7777B4E42ACFC4097D5F7FD097123CAEED5FE6D890EC965217CF1D06D8A82A71A850E269C918DBD09B52F9E69BFB12F8FC3FE02846A0CCBB87A9CA0F6913BA08F6D6EDF326C531D67EA9ADB4EAB7E5930A45F29BADC290BAD51DBD0AA4FCB6D79C61B84D6FD61912A13EB98A8107974D9572928522653B113B7508A3882252347135C94C8705EE5D1876950EE0B2FF5E14B73DADD28/2025560803.m3u8?from=player&svrtime=1795708508&pid=600190407&cdn=5401
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://live.fanmingming.cn/tv/山西卫视.png" group-title="卫视",山西卫视
 https://bkhlsliveali-cdn.ysp.cctv.cn/6BEACD1F6307229D863DE35217B86797734CEA2DFC7F4441C54A633AF1CFCFB12CF2E77A838547B6DDF468B6E6A85298C4BC75762F0362025E6E5AFBBA1CDDDCCA90821C9E795906C615C808DAEDB4CE0D68EE5464ADEB8B0AE6A042F1A1C9AB50FC2EC36A89D101860E6BF624CE0B6A1FE9EF28F11B5903AA178F74251C420D2A3D39933F85E42A2F180B865CBA82209AB649894A2C2E90C0DBB09E51A12039/2025560803.m3u8?from=player&svrtime=1795703571&pid=600190407&cdn=5506
@@ -531,9 +531,9 @@ https://live-dtocnc-cdn.ysp.cctv.cn/CD8A3127815D36BBC20ED4C8807F59B840758E022A44
 https://outlivecloud-cdn.ysp.cctv.cn/6D5095AD3312BD1DCF4CD5BA43D70610B69066E74E57DB45D42E6B0B98A81DFF925D291AF5B95F50F726E2C57D30B494025669B356BB1259DE43CA200E7B1C4185D44C61E4E75F3C504D422EE8746B0093D94427537D6B6C4F6E5E1F58500C757141196BED23E0A01908A986ECA7249DEF75D57D472B3848FC192FAA1D91E49A474D8F466C7EF749E84C93710D6B86E45D7D13F3BDB80320DB85E62A18C03355/2024171503.m3u8?from=player&svrtime=1796651001&pid=600002493&cdn=5401
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://live.fanmingming.cn/tv/河南卫视.png" group-title="卫视",河南卫视
 https://outlivecloud-cdn.ysp.cctv.cn/63B26E6921EB40C0FFBC056DDFD655D6E2E0AF451271B9B266372002F1B1CB9AF44FF621C9F523E177084C5321CDC27D745ADB4C41632967207A5AE884194A4E76F0C7D2385A884E395B27DD86C2D6194F7C96A72408DB50CEE84F0304446E99885B291802ACEC90B94BEE1EC11CA7AEDA380E683FD7719B801C85DA9B3AD9E1F0EA74019EDFC9C3860A86B26EA9F045BE6CC3062D39099E5661E0A8EF2EAF4E/2029797303.m3u8?from=player&svrtime=1795708507&pid=600002525&cdn=5401
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://live.fanmingming.cn/tv/河南卫视.png" group-title="卫视",河南卫视
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="卫视",河南卫视
 https://bkoutlivecloud-cdn.ysp.cctv.cn/EFD74997F8A364B7B8B9B862F004140E623895EAC531DB6AA039B61B899E974C822D69BA94927181AC092F5549F0BD382219BE3096B78CF1D8BEDC285B2DCF2E42543121E358A5610E9EA6477833FA1B63064359B2ABDDDBBD70A2A3080C1F6BFD1DCC32A861CABEDAAD0A7897DCD84ED480F494ED9A5D90F0D7B0F459C4E5F4DD6CCB24820B3A23800EB34EA4DC737D9F41E8ADE56660377F287276B34CC6EA/2029797303.m3u8?from=player&svrtime=1795716668&pid=600002525&cdn=5401
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://live.fanmingming.cn/tv/河南卫视.png" group-title="卫视",河南卫视
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="卫视",河南卫视
 https://bklive-dtocnc-cdn.ysp.cctv.cn/EBD9C1EEB8DDA9557882780E5961F3FFA3AD25F5F361A9662B38EF0CAB3B33197D291FB55A5595D4ED82AD0D130A22366E20AFFFEDB3DBAD61C2663C9F3D04A48483CD0D37FFA0520E374ACB676E0DEA8522411AEEE87F2DBE1E085F7BE6C4480C832339701C76A665209EFCF466C48F8AEA9A025AEF74095CA5D26FB37B7A2C58CAD9FB3D975561657626A6FECD1E7670A0AEB7EA51EC245DA1BF6C93565429/2029797303.m3u8?from=player&svrtime=1795707934&pid=600002525&cdn=5505
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://live.fanmingming.cn/tv/河南卫视.png" group-title="卫视",河南卫视
 https://outlivecloud-cdn.ysp.cctv.cn/63A3431EF0EB0F644049413D229611D73C252EB9BA5E19D9A2F3F1606A2D16914A65D2776C574444465C9A218D4A370FECDCF6B96F262225F34A590DEA174386DB535D0A9F312FBC59D194DD26328A17FDB62C8A1D12DA0D7280726B5A31717FF9365F46214018B10F532210DB26490121E5B003E2F22ED5307A4ACFA22A476951F191D65A52CAF28446D96F163892E1461B846F5DAD4EB25D8AAD40B3B0E0BB/2029797303.m3u8?from=player&svrtime=1795709524&pid=600002525&cdn=5401
@@ -688,7 +688,7 @@ https://stream2.jlntv.cn/naxw/sd/live.m3u8
 #EXTINF:-1 tvg-id="平泉综合" tvg-name="平泉综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/平泉综合.png" group-title="河北",平泉综合
 https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="昌黎综合" tvg-name="昌黎综合" tvg-logo="https://live.fanmingming.cn/tv/昌黎综合.png" group-title="河北",昌黎综合
-https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
+https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
 #EXTINF:-1 tvg-id="河北4k" tvg-name="河北4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/河北4K.png" group-title="河北",河北4K
 https://event.pull.hebtv.com:443/live/live101.m3u8
 #EXTINF:-1 tvg-id="河北农民" tvg-name="河北农民" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北农民.png" group-title="河北",河北农民
@@ -743,33 +743,33 @@ http://120.76.248.139/live/bfgd/4200000077.m3u8
 http://120.76.248.139/live/bfgd/4200000481.m3u8
 #EXTINF:-1 tvg-id="辽宁公共" tvg-name="辽宁公共" tvg-logo="https://live.fanmingming.cn/tv/辽宁公共.png" group-title="辽宁",辽宁公共
 http://dassby.qqff.top:99/live/辽宁公共/index.m3u8
-#EXTINF:-1 tvg-id="辽宁北方" tvg-name="辽宁北方" tvg-logo="https://live.fanmingming.cn/tv/辽宁北方.png" group-title="辽宁",辽宁北方
+#EXTINF:-1 tvg-id="辽宁北方" tvg-name="辽宁北方" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁北方.png" group-title="辽宁",辽宁北方
 http://dassby.qqff.top:99/live/辽宁北方/index.m3u8
-#EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="https://live.fanmingming.cn/tv/辽宁影视.png" group-title="辽宁",辽宁影视剧
+#EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="https://live.fanmingming.cn/tv/辽宁影视剧.png" group-title="辽宁",辽宁影视剧
 http://120.76.248.139/live/bfgd/4200000070.m3u8
-#EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="https://live.fanmingming.cn/tv/辽宁影视.png" group-title="辽宁",辽宁影视剧
+#EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="https://live.fanmingming.cn/tv/辽宁影视剧.png" group-title="辽宁",辽宁影视剧
 http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8
-#EXTINF:-1 tvg-id="辽宁教育青少" tvg-name="辽宁教育青少" tvg-logo="https://live.fanmingming.cn/tv/辽宁青少.png" group-title="辽宁",辽宁教育青少
+#EXTINF:-1 tvg-id="辽宁教育青少" tvg-name="辽宁教育青少" tvg-logo="https://live.fanmingming.cn/tv/辽宁教育青少.png" group-title="辽宁",辽宁教育青少
 http://dassby.qqff.top:99/live/辽宁教育青少/index.m3u8
-#EXTINF:-1 tvg-id="辽宁教育青少" tvg-name="辽宁教育青少" tvg-logo="https://live.fanmingming.cn/tv/辽宁青少.png" group-title="辽宁",辽宁教育青少
+#EXTINF:-1 tvg-id="辽宁教育青少" tvg-name="辽宁教育青少" tvg-logo="https://live.fanmingming.cn/tv/辽宁教育青少.png" group-title="辽宁",辽宁教育青少
 http://120.76.248.139/live/bfgd/4200000075.m3u8
 #EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="https://live.fanmingming.cn/tv/辽宁生活.png" group-title="辽宁",辽宁生活
 http://120.76.248.139/live/bfgd/4200000073.m3u8
 #EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="https://live.fanmingming.cn/tv/辽宁生活.png" group-title="辽宁",辽宁生活
 http://dassby.qqff.top:99/live/辽宁生活/index.m3u8
-#EXTINF:-1 tvg-id="辽宁经济" tvg-name="辽宁经济" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/liaoning/Liaoning7.png" group-title="辽宁",辽宁经济
+#EXTINF:-1 tvg-id="辽宁经济" tvg-name="辽宁经济" tvg-logo="https://live.fanmingming.cn/tv/辽宁经济.png" group-title="辽宁",辽宁经济
 http://120.76.248.139/live/bfgd/4200000076.m3u8
-#EXTINF:-1 tvg-id="辽宁经济" tvg-name="辽宁经济" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/liaoning/Liaoning7.png" group-title="辽宁",辽宁经济
+#EXTINF:-1 tvg-id="辽宁经济" tvg-name="辽宁经济" tvg-logo="https://live.fanmingming.cn/tv/辽宁经济.png" group-title="辽宁",辽宁经济
 http://120.76.248.139/live/bfgd/4200000480.m3u8
-#EXTINF:-1 tvg-id="辽宁经济" tvg-name="辽宁经济" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/liaoning/Liaoning7.png" group-title="辽宁",辽宁经济
+#EXTINF:-1 tvg-id="辽宁经济" tvg-name="辽宁经济" tvg-logo="https://live.fanmingming.cn/tv/辽宁经济.png" group-title="辽宁",辽宁经济
 http://dassby.qqff.top:99/live/辽宁经济/index.m3u8
-#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="https://live.fanmingming.cn/tv/辽宁都市.png" group-title="辽宁",辽宁都市
+#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁都市.png" group-title="辽宁",辽宁都市
 http://120.76.248.139/live/bfgd/4200000610.m3u8
-#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="https://live.fanmingming.cn/tv/辽宁都市.png" group-title="辽宁",辽宁都市
+#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁都市.png" group-title="辽宁",辽宁都市
 http://dassby.qqff.top:99/live/辽宁都市/index.m3u8
-#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="https://live.fanmingming.cn/tv/辽宁都市.png" group-title="辽宁",辽宁都市
+#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁都市.png" group-title="辽宁",辽宁都市
 http://120.76.248.139/live/bfgd/4200000068.m3u8
-#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="https://live.fanmingming.cn/tv/辽宁都市.png" group-title="辽宁",辽宁都市
+#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁都市.png" group-title="辽宁",辽宁都市
 https://ls.qingting.fm/live/1099/64k.m3u8
 #EXTINF:-1 tvg-id="东丰" tvg-name="东丰" tvg-logo="https://tb.zbds.top/logo/东丰.png" group-title="吉林",东丰
 http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
@@ -831,7 +831,7 @@ http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
 http://stream.hrbtv.net/ylpd/sd/live.m3u8?zheild
 #EXTINF:-1 tvg-id="哈尔滨影视" tvg-name="哈尔滨影视" tvg-logo="https://live.fanmingming.cn/tv/哈尔滨影视.png" group-title="黑龙江",哈尔滨影视
 http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
-#EXTINF:-1 tvg-id="哈尔滨新闻综合" tvg-name="哈尔滨新闻综合" tvg-logo="https://live.fanmingming.cn/tv/哈尔滨新闻综合.png" group-title="黑龙江",哈尔滨新闻综合
+#EXTINF:-1 tvg-id="哈尔滨新闻综合" tvg-name="哈尔滨新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/哈尔滨新闻综合.png" group-title="黑龙江",哈尔滨新闻综合
 http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
 #EXTINF:-1 tvg-id="哈尔滨生活" tvg-name="哈尔滨生活" tvg-logo="https://live.fanmingming.cn/tv/哈尔滨生活.png" group-title="黑龙江",哈尔滨生活
 http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
@@ -853,7 +853,7 @@ https://idclive.hljtv.com:4430/live/dushi_hd.m3u8
 http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
 #EXTINF:-1 tvg-id="普陀" tvg-name="普陀电视台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/普陀电视台.png" group-title="上海",普陀电视台
 https://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
-#EXTINF:-1 tvg-id="南京少儿" tvg-name="南京少儿" tvg-logo="https://live.fanmingming.cn/tv/南京少儿.png" group-title="江苏",南京少儿
+#EXTINF:-1 tvg-id="南京少儿" tvg-name="南京少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京少儿.png" group-title="江苏",南京少儿
 http://nklive.nbs.cn/hls/e0981f3f-1a20-4a59-b8d1-17feb83a4610/index.m3u8
 #EXTINF:-1 tvg-id="南京教科" tvg-name="南京教科" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京教科.png" group-title="江苏",南京教科
 http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
@@ -880,7 +880,7 @@ https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 #EXTINF:-1 tvg-id="苏州4k" tvg-name="苏州4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/苏州4K.png" group-title="江苏",苏州4K
 https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 #EXTINF:-1 tvg-id="钱江都市" tvg-name="钱江都市" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang1.png" group-title="江苏",钱江都市
-https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?
 #EXTINF:-1 tvg-id="镇江新闻综合" tvg-name="镇江新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/镇江新闻综合.png" group-title="江苏",镇江新闻综合
 http://cm-wshls.homecdn.com/live/2aa50.m3u8
 #EXTINF:-1 tvg-id="靖江新闻综合" tvg-name="靖江新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖江新闻综合.png" group-title="江苏",靖江新闻综合
@@ -897,14 +897,14 @@ http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
 https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 tvg-id="东阳影视生活" tvg-name="东阳影视生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东阳影视生活.png" group-title="浙江",东阳影视生活
 http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
-#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/zhejiang/Zhejiang8.png" group-title="浙江",之江纪录
+#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/之江纪录.png" group-title="浙江",之江纪录
 http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
-#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/zhejiang/Zhejiang8.png" group-title="浙江",之江纪录
+#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/之江纪录.png" group-title="浙江",之江纪录
 https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
-#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/zhejiang/Zhejiang8.png" group-title="浙江",之江纪录
+#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/之江纪录.png" group-title="浙江",之江纪录
 https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 #EXTINF:-1 tvg-id="云和新闻综合" tvg-name="云和新闻综合" tvg-logo="https://live.fanmingming.cn/tv/云和新闻综合.png" group-title="浙江",云和新闻综合
-http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="余姚姚江文化" tvg-name="余姚姚江文化" tvg-logo="https://www.xn--rgv465a.top/tvlogo/余姚姚江文化.png" group-title="浙江",余姚姚江文化
 http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="余姚姚江文化" tvg-name="余姚姚江文化" tvg-logo="https://www.xn--rgv465a.top/tvlogo/余姚姚江文化.png" group-title="浙江",余姚姚江文化
@@ -942,7 +942,7 @@ http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="开化新闻综合" tvg-name="开化新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/开化新闻综合.png" group-title="浙江",开化新闻综合
 http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="文成新闻综合" tvg-name="文成新闻综合" tvg-logo="https://live.fanmingming.cn/tv/文成新闻综合.png" group-title="浙江",文成新闻综合
-http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="新昌休闲影视" tvg-name="新昌休闲影视" group-title="浙江",新昌休闲影视
 https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 #EXTINF:-1 tvg-id="新昌新闻综合" tvg-name="新昌新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/新昌新闻综合.png" group-title="浙江",新昌新闻综合
@@ -967,7 +967,7 @@ http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
 http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江公共新闻" tvg-name="浙江公共新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江公共新闻.png" group-title="浙江",浙江公共新闻
 http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
-#EXTINF:-1 tvg-id="浙江国际" tvg-name="浙江国际" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang7.png" group-title="浙江",浙江国际
+#EXTINF:-1 tvg-id="浙江国际" tvg-name="浙江国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江国际.png" group-title="浙江",浙江国际
 http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang6.png" group-title="浙江",浙江少儿
 http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
@@ -992,7 +992,7 @@ http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8
 #EXTINF:-1 tvg-id="浙江新闻" tvg-name="浙江新闻" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang5.png" group-title="浙江",浙江新闻
 http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8
 #EXTINF:-1 tvg-id="浙江新闻" tvg-name="浙江新闻" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang5.png" group-title="浙江",浙江新闻
-https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?
 #EXTINF:-1 tvg-id="浙江民生" tvg-name="浙江民生" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江民生.png" group-title="浙江",浙江民生
 http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江民生" tvg-name="浙江民生" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江民生.png" group-title="浙江",浙江民生
@@ -1000,9 +1000,9 @@ http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8
 #EXTINF:-1 tvg-id="浙江民生" tvg-name="浙江民生" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江民生.png" group-title="浙江",浙江民生
 http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江民生休闲" tvg-name="浙江民生休闲" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang4.png" group-title="浙江",浙江民生休闲
-https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
-#EXTINF:-1 tvg-id="浙江民生休闲" tvg-name="浙江民生休闲" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang4.png" group-title="浙江",浙江民生休闲
 http://ali-xwl.cztv.com/live/channel061080Plxw.m3u8
+#EXTINF:-1 tvg-id="浙江民生休闲" tvg-name="浙江民生休闲" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang4.png" group-title="浙江",浙江民生休闲
+https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?
 #EXTINF:-1 tvg-id="浙江生活" tvg-name="浙江生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江生活.png" group-title="浙江",浙江生活
 http://ls.qingting.fm/live/1099.m3u8
 #EXTINF:-1 tvg-id="浙江留学" tvg-name="浙江留学" tvg-logo="https://livecdn.zbds.org/logo/浙江留学.png" group-title="浙江",浙江留学
@@ -1061,7 +1061,7 @@ http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
 http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
 #EXTINF:-1 tvg-id="青田" tvg-name="青田电视台" tvg-logo="https://live.fanmingming.cn/tv/青田电视台.png" group-title="浙江",青田电视台
 http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
-#EXTINF:-1 tvg-id="龙泉新闻综合" tvg-name="龙泉新闻综合" group-title="浙江",龙泉新闻综合
+#EXTINF:-1 tvg-id="龙泉新闻综合" tvg-name="龙泉新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/龙泉新闻综合.png" group-title="浙江",龙泉新闻综合
 http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
 #EXTINF:-1 tvg-id="龙游新闻综合" tvg-name="龙游新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/龙游新闻综合.png" group-title="浙江",龙游新闻综合
 http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed
@@ -1165,15 +1165,15 @@ http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1
 http://ls.qingting.fm/live/4877.m3u8
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://live.fanmingming.cn/tv/广东体育.png" group-title="广东",广东体育
 https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8
-#EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://live.fanmingming.cn/tv/广东民生.png" group-title="广东",广东民生
+#EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东民生.png" group-title="广东",广东民生
 http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://live.fanmingming.cn/tv/广东民生.png" group-title="广东",广东民生
+#EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东民生.png" group-title="广东",广东民生
 http://183.11.239.36:808/hls/18/index.m3u8
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://live.fanmingming.cn/tv/广东珠江.png" group-title="广东",广东珠江
 http://r.jdshipin.com/sE5vO
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="https://live.fanmingming.cn/tv/广州新闻.png" group-title="广东",广州新闻
 http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
-#EXTINF:-1 tvg-id="广州竞赛" tvg-name="广州竞赛" tvg-logo="https://live.fanmingming.cn/tv/广州竞赛.png" group-title="广东",广州竞赛
+#EXTINF:-1 tvg-id="广州竞赛" tvg-name="广州竞赛" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广州竞赛.png" group-title="广东",广州竞赛
 http://8.138.7.223/tv/gzjs.m3u8
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://live.fanmingming.cn/tv/广州综合.png" group-title="广东",广州综合
 http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
@@ -1225,11 +1225,11 @@ http://183.64.181.25:40023/rongchang01.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="铜梁综合" tvg-name="铜梁综合" tvg-logo="https://livecdn.zbds.org/logo/铜梁综合.png" group-title="重庆",铜梁综合
 http://183.64.174.171:40123/ch1.m3u8?zzhongqd
-#EXTINF:-1 tvg-id="乐至综合" tvg-name="乐至综合" group-title="四川",乐至综合
+#EXTINF:-1 tvg-id="乐至综合" tvg-name="乐至综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/乐至综合.png" group-title="四川",乐至综合
 http://175.155.106.72:89/live1/live1.m3u8?zsicd
 #EXTINF:-1 tvg-id="井研综合" tvg-name="井研综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/井研综合.png" group-title="四川",井研综合
 http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
-#EXTINF:-1 tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/sichuan/Sichuan7.png" group-title="四川",四川科教
+#EXTINF:-1 tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川科教.png" group-title="四川",四川科教
 http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
 #EXTINF:-1 tvg-id="夹江新闻综合" tvg-name="夹江新闻综合" tvg-logo="https://livecdn.zbds.org/logo/夹江新闻综合.png" group-title="四川",夹江新闻综合
 http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd
@@ -1255,13 +1255,13 @@ http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8
 http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8
 #EXTINF:-1 tvg-id="金川乡村" tvg-name="金川乡村" tvg-logo="https://live.fanmingming.cn/tv/金川乡村.png" group-title="四川",金川乡村
 http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
-#EXTINF:-1 tvg-id="金川新闻综合" tvg-name="金川新闻综合" tvg-logo="https://live.fanmingming.cn/tv/金川新闻综合.png" group-title="四川",金川新闻综合
+#EXTINF:-1 tvg-id="金川新闻综合" tvg-name="金川新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/金川新闻综合.png" group-title="四川",金川新闻综合
 http://139.203.180.9:90/live/zhxw.m3u8
 #EXTINF:-1 tvg-id="青川综合" tvg-name="青川综合" tvg-logo="https://live.fanmingming.cn/tv/青川综合.png" group-title="四川",青川综合
 http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
 #EXTINF:-1 tvg-id="安顺新闻" tvg-name="安顺新闻" tvg-logo="https://www.tvchinese.net/uploads/tv/anshun.jpg" group-title="贵州",安顺新闻
 http://hplayer1.juyun.tv/camera/154379194.m3u8
-#EXTINF:-1 tvg-id="安顺综合新闻" tvg-name="安顺综合新闻" tvg-logo="https://www.tvchinese.net/uploads/tv/anshun.jpg" group-title="贵州",安顺综合新闻
+#EXTINF:-1 tvg-id="安顺新闻" tvg-name="安顺新闻" tvg-logo="https://www.tvchinese.net/uploads/tv/anshun.jpg" group-title="贵州",安顺新闻
 https://hplayer1.juyun.tv/camera/154379194.m3u8
 #EXTINF:-1 tvg-id="文山州公共" tvg-name="文山州公共" tvg-logo="https://www.xn--rgv465a.top/tvlogo/文山州公共.png" group-title="云南",文山州公共
 http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8
@@ -1343,41 +1343,41 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226379/1.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226380/1.m3u8
 #EXTINF:-1 tvg-id="镇巴1" tvg-name="镇巴-1" group-title="陕西",镇巴-1
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226457/1.m3u8
-#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi6.png" group-title="陕西",陕西体育休闲
+#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西体育休闲.png" group-title="陕西",陕西体育休闲
 http://stream.snrtv.com/sxbc-7-bgkl47.m3u8
-#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi6.png" group-title="陕西",陕西体育休闲
+#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西体育休闲.png" group-title="陕西",陕西体育休闲
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226363/index.m3u8
-#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi6.png" group-title="陕西",陕西体育休闲
+#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西体育休闲.png" group-title="陕西",陕西体育休闲
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226363/1.m3u8
-#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi6.png" group-title="陕西",陕西体育休闲
+#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西体育休闲.png" group-title="陕西",陕西体育休闲
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227111/index.m3u8
-#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi1.png" group-title="陕西",陕西新闻资讯
+#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西新闻资讯.png" group-title="陕西",陕西新闻资讯
 http://stream.snrtv.com/sxbc-1-nsyADG.m3u8
-#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi1.png" group-title="陕西",陕西新闻资讯
+#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西新闻资讯.png" group-title="陕西",陕西新闻资讯
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226357/index.m3u8
-#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi1.png" group-title="陕西",陕西新闻资讯
+#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西新闻资讯.png" group-title="陕西",陕西新闻资讯
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226357/index.m3u8
-#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi1.png" group-title="陕西",陕西新闻资讯
+#EXTINF:-1 tvg-id="陕西新闻资讯" tvg-name="陕西新闻资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西新闻资讯.png" group-title="陕西",陕西新闻资讯
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226357/1.m3u8
-#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://live.fanmingming.cn/tv/陕西秦腔.png" group-title="陕西",陕西秦腔
+#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" group-title="陕西",陕西秦腔
 http://stream.snrtv.com/sxbc-5-ezFOQ8.m3u8
-#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://live.fanmingming.cn/tv/陕西秦腔.png" group-title="陕西",陕西秦腔
+#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" group-title="陕西",陕西秦腔
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226361/index.m3u8
-#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://live.fanmingming.cn/tv/陕西秦腔.png" group-title="陕西",陕西秦腔
+#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" group-title="陕西",陕西秦腔
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227125/index.m3u8
-#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://live.fanmingming.cn/tv/陕西秦腔.png" group-title="陕西",陕西秦腔
+#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" group-title="陕西",陕西秦腔
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226361/1.m3u8
-#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://live.fanmingming.cn/tv/陕西秦腔.png" group-title="陕西",陕西秦腔
+#EXTINF:-1 tvg-id="陕西秦腔" tvg-name="陕西秦腔" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西公共.png" group-title="陕西",陕西秦腔
 http://ls.qingting.fm/live/1222.m3u8
 #EXTINF:-1 tvg-id="陕西移动电视" tvg-name="陕西移动电视" group-title="陕西",陕西移动电视
 http://stream.snrtv.com/sxbc-yd-twS047.m3u8
-#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi2.png" group-title="陕西",陕西都市青春
+#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西都市青春.png" group-title="陕西",陕西都市青春
 http://stream.snrtv.com/sxbc-2-gmvxyI.m3u8
-#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi2.png" group-title="陕西",陕西都市青春
+#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西都市青春.png" group-title="陕西",陕西都市青春
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226358/index.m3u8
-#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi2.png" group-title="陕西",陕西都市青春
+#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西都市青春.png" group-title="陕西",陕西都市青春
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226358/index.m3u8
-#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi2.png" group-title="陕西",陕西都市青春
+#EXTINF:-1 tvg-id="陕西都市青春" tvg-name="陕西都市青春" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西都市青春.png" group-title="陕西",陕西都市青春
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226358/1.m3u8
 #EXTINF:-1 tvg-id="陕西银龄" tvg-name="陕西银龄" tvg-logo="https://live.fanmingming.cn/tv/陕西银龄.png" group-title="陕西",陕西银龄
 http://stream.snrtv.com/sxbc-3-jlDEI3.m3u8
@@ -1395,7 +1395,7 @@ http://zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225874/index.m3u8
 http://play.kankanlive.com/live/1720583434627241.m3u8
 #EXTINF:-1 tvg-id="渭源新闻" tvg-name="渭源新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/渭源新闻.png" group-title="甘肃",渭源新闻
 http://play.kankanlive.com/live/1720408280309109.m3u8
-#EXTINF:-1 tvg-id="甘肃都市" tvg-name="甘肃都市" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/gansu/Gansu1.png" group-title="甘肃",甘肃都市
+#EXTINF:-1 tvg-id="甘肃都市" tvg-name="甘肃都市" tvg-logo="https://www.xn--rgv465a.top/tvlogo/甘肃都市.png" group-title="甘肃",甘肃都市
 https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8
 #EXTINF:-1 tvg-id="白银综合" tvg-name="白银综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/白银综合.png" group-title="甘肃",白银综合
 http://play.kankanlive.com/live/1720408089419110.m3u8
@@ -1407,13 +1407,13 @@ https://hls-hdapp.hdhhy.cn/ashh-tv/zhds.m3u8?sign=26c873e6e3d94ba02aa78c0fbf326d
 http://124.88.144.73:1935/live/xwzh/playlist.m3u8?zxinjd
 #EXTINF:-1 tvg-id="玛纳斯综合" tvg-name="玛纳斯综合" tvg-logo="https://livecdn.zbds.org/logo/玛纳斯综合.png" group-title="新疆",玛纳斯综合
 http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,
-#EXTINF:-1 tvg-id="tvbs" tvg-name="TVBS" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/TVBS1.png" group-title="香港",TVBS
+#EXTINF:-1 tvg-id="tvbs" tvg-name="TVBS" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="香港",TVBS
 http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="tvbs" tvg-name="TVBS" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/TVBS1.png" group-title="香港",TVBS
+#EXTINF:-1 tvg-id="tvbs" tvg-name="TVBS" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="香港",TVBS
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="tvb翡翠" tvg-name="TVB翡翠" tvg-logo="https://i.imgur.com/896132Z.png" group-title="香港",TVB翡翠
+#EXTINF:-1 tvg-id="tvb翡翠" tvg-name="TVB翡翠" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/TVB Plus.png" group-title="香港",TVB翡翠
 https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
-#EXTINF:-1 tvg-id="tvb翡翠" tvg-name="TVB翡翠" tvg-logo="https://i.imgur.com/896132Z.png" group-title="香港",TVB翡翠
+#EXTINF:-1 tvg-id="tvb翡翠" tvg-name="TVB翡翠" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/TVB Plus.png" group-title="香港",TVB翡翠
 http://r.jdshipin.com/ndGgS
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视中文台.png" group-title="香港",凤凰中文
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226547/index.m3u8
@@ -1567,9 +1567,9 @@ http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 #EXTINF:-1 tvg-id="人在囧途" tvg-name="人在囧途" tvg-logo="https://gh.tryxd.cn/raw.githubusercontent.com/suxuang/myIPTV/main/img/电影.png" group-title="网络",人在囧途
 https://vip.ffzy-play.com/20221018/1953_2d6ba500/index.m3u8
-#EXTINF:-1 tvg-id="今日俄罗斯" tvg-name="今日俄罗斯" tvg-logo="https://i.imgur.com/t8X4wPZ.png" group-title="网络",今日俄罗斯
+#EXTINF:-1 tvg-id="今日俄罗斯" tvg-name="今日俄罗斯" tvg-logo="https://gh.tryxd.cn/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT德国.png" group-title="网络",今日俄罗斯
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8
-#EXTINF:-1 tvg-id="今日俄罗斯" tvg-name="今日俄罗斯" tvg-logo="https://i.imgur.com/t8X4wPZ.png" group-title="网络",今日俄罗斯
+#EXTINF:-1 tvg-id="今日俄罗斯" tvg-name="今日俄罗斯" tvg-logo="https://gh.tryxd.cn/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT德国.png" group-title="网络",今日俄罗斯
 https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8
 #EXTINF:-1 tvg-id="今日俄罗斯法语" tvg-name="今日俄罗斯法语" tvg-logo="https://gh.tryxd.cn/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT.png" group-title="网络",今日俄罗斯法语
 https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8
@@ -1593,9 +1593,9 @@ http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94
 https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
 #EXTINF:-1 tvg-id="发现中国" tvg-name="发现中国" group-title="网络",发现中国
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
-#EXTINF:-1 tvg-id="台球" tvg-name="台球" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="网络",台球
+#EXTINF:-1 tvg-id="台球" tvg-name="台球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/央视台球.png" group-title="网络",台球
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226956/index.m3u8
-#EXTINF:-1 tvg-id="台球" tvg-name="台球" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="网络",台球
+#EXTINF:-1 tvg-id="台球" tvg-name="台球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/央视台球.png" group-title="网络",台球
 http://dassby.qqff.top:99/live/央视台球/index.m3u8
 #EXTINF:-1 tvg-id="唯心电视" tvg-name="唯心电视" tvg-logo="https://i.imgur.com/s8tiTeb.png" group-title="网络",唯心电视
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
@@ -1617,7 +1617,7 @@ https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EU
 https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EUTVqvs-1000-1_live.m3u8
 #EXTINF:-1 tvg-id="彭博亚洲" tvg-name="彭博亚洲" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/BloombergTV.png" group-title="网络",彭博亚洲
 https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8
-#EXTINF:-1 tvg-id="文化精品" tvg-name="文化精品" tvg-logo="https://i.imgur.com/Paig8gG.png" group-title="网络",文化精品
+#EXTINF:-1 tvg-id="文化精品" tvg-name="文化精品" tvg-logo="https://www.xn--rgv465a.top/tvlogo/文化精品.png" group-title="网络",文化精品
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226981/index.m3u8
 #EXTINF:-1 tvg-id="新视觉" tvg-name="新视觉" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/xsj.png" group-title="网络",新视觉
 http://120.76.248.139/live/bfgd/4200000249.m3u8
@@ -1637,11 +1637,11 @@ https://epg.pw/stream/ffcb6572863f0745a7369fbd9d901f1dfd0ab8fab8bad8bebb4e01c90b
 http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 #EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="https://live.fanmingming.cn/tv/上海第一财经.png" group-title="网络",第一财经
 http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
-#EXTINF:-1 tvg-id="精品体育" tvg-name="精品体育" tvg-logo="https://epg.iill.top/logo/NewTV精品体育.png" group-title="网络",精品体育
+#EXTINF:-1 tvg-id="精品体育" tvg-name="精品体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/精品体育.png" group-title="网络",精品体育
 https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8
-#EXTINF:-1 tvg-id="精品体育" tvg-name="精品体育" tvg-logo="https://epg.iill.top/logo/NewTV精品体育.png" group-title="网络",精品体育
+#EXTINF:-1 tvg-id="精品体育" tvg-name="精品体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/精品体育.png" group-title="网络",精品体育
 https://epg.pw/stream/866a097a0907c9832440f8df38272dd555abf05200dfbafcc137e214c9b30ca7.m3u8
-#EXTINF:-1 tvg-id="精品体育" tvg-name="精品体育" tvg-logo="https://epg.iill.top/logo/NewTV精品体育.png" group-title="网络",精品体育
+#EXTINF:-1 tvg-id="精品体育" tvg-name="精品体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/精品体育.png" group-title="网络",精品体育
 https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8
 #EXTINF:-1 tvg-id="纪实科教" tvg-name="纪实科教" tvg-logo="https://live.fanmingming.cn/tv/北京纪实科教.png" group-title="网络",纪实科教
 http://120.76.248.139/live/bfgd/4200000113.m3u8
