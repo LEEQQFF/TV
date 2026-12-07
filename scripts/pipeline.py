@@ -447,17 +447,19 @@ def aggregate(items: list[dict], cfg: dict, name_map: dict, city_map: dict) -> d
 
 # ---------------------------------------------------------------- 网页人工维护
 def apply_manual_overrides(groups: list[dict], name_map: dict, city_map: dict) -> tuple[list[dict], dict]:
-    """应用网页提交的改名/归类/分组重命名，并按新名称重新归类。
+    """应用网页提交的改名/整频道调组/单条线路调组/分组重命名。
 
-    人工名称写入 channel.name（维护名），上游原始名保留在 channel.name_source。
+    人工名称写入 channel.name（维护名），上游原始名保留在 channel.name_source；
+    线路按 URL 稳定定位，移动后随目标频道参与排序、检活和公网订阅导出。
     """
+    empty = {"renamed": 0, "moved": 0, "moved_streams": 0}
     path = ROOT / "config" / "manual_overrides.json"
     if not path.exists():
-        return groups, {"renamed": 0, "moved": 0}
+        return groups, dict(empty)
     try:
         ov = json.loads(path.read_text(encoding="utf-8"))
     except Exception:
-        return groups, {"renamed": 0, "moved": 0}
+        return groups, dict(empty)
 
     alias = {str(k): str(v) for k, v in (ov.get("group_aliases") or {}).items() if k and v}
     names = {str(k): str(v).strip()[:60] for k, v in (ov.get("channel_names") or {}).items()
@@ -482,18 +484,61 @@ def apply_manual_overrides(groups: list[dict], name_map: dict, city_map: dict) -
                 renamed += 1
             ch["name"] = new_name
             ch["name_maintained"] = True
+        # 改名只改显示名，不擅自改变分组；分组由网页下拉/拖拽明确指定
         target = next((gmap[k] for k in keys if k in gmap), None)
         if target:
             target = alias.get(target, target)
-        elif new_name:
-            target, _, _ = classify_channel(new_name,
-                                            {"raw_name": new_name}, name_map, city_map)
         if target and target != gname:
             pair[0] = target
             moved += 1
 
-    order = list(dict.fromkeys([g["name"] for g in groups] +
-                               [str(x) for x in (ov.get("groups") or [])] +
+    # 单条线路调组：以 URL 定位，目标频道不存在时按人工指定名称新建
+    moved_streams = 0
+    for mv in (ov.get("stream_moves") or []):
+        if not isinstance(mv, dict):
+            continue
+        url = str(mv.get("url") or "").strip()
+        if not url:
+            continue
+        src_ch = next((ch for _, ch in pairs
+                       if any(s.get("url") == url for s in ch.get("streams", []))), None)
+        if not src_ch:
+            continue
+        target_key = str(mv.get("target") or "").strip()
+        target_group = str(mv.get("group") or "").strip()[:40]
+        target_name = str(mv.get("target_name") or "").strip()[:60]
+
+        def find_channel(key: str, only_group: str | None = None):
+            for gname, ch in pairs:
+                if only_group and gname != only_group:
+                    continue
+                keys = [ch.get("uid", ""), ch.get("id", ""), ch.get("name", ""),
+                        ch.get("name_source", "")]
+                if key and key in keys:
+                    return ch
+            return None
+
+        tgt = find_channel(target_key) if target_key else None
+        if not tgt and target_name:
+            tgt = find_channel(target_name, target_group or None)
+        if not tgt:
+            gname = target_group or "网络"
+            nm = target_name or "手动频道"
+            tgt = {"id": rg.norm(nm),
+                   "uid": hashlib.md5(f"{gname}|{nm}|{url}".encode("utf-8")).hexdigest()[:10],
+                   "name": nm, "name_source": nm, "logo": "", "streams": []}
+            pairs.append([gname, tgt])
+        idx = next((i for i, s in enumerate(src_ch.get("streams", []))
+                    if s.get("url") == url), -1)
+        if idx < 0 or src_ch is tgt:
+            continue
+        st = src_ch["streams"].pop(idx)
+        if not any(s.get("url") == url for s in tgt.setdefault("streams", [])):
+            tgt["streams"].append(st)
+        moved_streams += 1
+
+    custom_groups = [str(x) for x in (ov.get("groups") or [])]
+    order = list(dict.fromkeys([g["name"] for g in groups] + custom_groups +
                                [p[0] for p in pairs]))
     buckets: dict[str, list] = defaultdict(list)
     for gname, ch in pairs:
@@ -507,7 +552,9 @@ def apply_manual_overrides(groups: list[dict], name_map: dict, city_map: dict) -
             else:
                 chans.sort(key=lambda c: rg.norm(c["name"]))
             result.append({"name": gname, "channels": chans})
-    return result, {"renamed": renamed, "moved": moved}
+        elif gname in custom_groups:
+            result.append({"name": gname, "channels": []})
+    return result, {"renamed": renamed, "moved": moved, "moved_streams": moved_streams}
 
 
 # ---------------------------------------------------------------- 检活
@@ -766,7 +813,7 @@ def main():
     agg = aggregate(items, cfg, name_map, city_map)
     groups = agg["groups"]
     groups, manual = apply_manual_overrides(groups, name_map, city_map)
-    print(f"[人工维护] 改名 {manual['renamed']} / 调组 {manual['moved']}", flush=True)
+    print(f"[人工维护] 改名 {manual['renamed']} / 调组 {manual['moved']} / 调线 {manual.get('moved_streams', 0)}", flush=True)
     print(f"[聚合] 频道 {sum(len(g['channels']) for g in groups)} / 线路 "
           f"{sum(len(c['streams']) for g in groups for c in g['channels'])}", flush=True)
 
@@ -795,6 +842,7 @@ def main():
             "dynamic_sources": len(extra),
             "manual_renamed": manual.get("renamed", 0),
             "manual_moved": manual.get("moved", 0),
+            "manual_moved_streams": manual.get("moved_streams", 0),
             "province_groups": len([g for g in groups if g["name"] in rg.PROVINCE_ORDER]),
         },
         "sources": [{"name": n, **v} for n, v in health.items()],

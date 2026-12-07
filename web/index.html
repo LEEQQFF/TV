@@ -75,6 +75,11 @@ table.resizable td.addr-cell{font:11px/1.5 ui-monospace,Menlo,Consolas,monospace
 .sub-ok{background:#3fb95022;color:var(--ok)}
 .sub-bad{background:#f8514922;color:var(--bad)}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.drag{cursor:grab;color:var(--muted);font-size:15px;user-select:none;padding:0 3px}
+.drag:active{cursor:grabbing}
+#moveModal{position:fixed;inset:0;background:#000a;z-index:60;overflow:auto}
+#moveModal .card{max-width:560px;margin:12vh auto;background:var(--panel)}
+#moveModal select{width:100%;max-width:100%}
 @media(max-width:900px){.layout,.split{grid-template-columns:1fr}aside{position:static;max-height:180px}}
 </style>
 </head>
@@ -182,7 +187,7 @@ table.resizable td.addr-cell{font:11px/1.5 ui-monospace,Menlo,Consolas,monospace
           <label class="note"><input type="checkbox" id="urlToggle" style="flex:none"> 显示 URL</label>
           <button class="ghost" id="exportBtn">导出修改 JSON</button>
         </div>
-        <div class="note" style="margin-bottom:10px">修改维护名后按回车、拖拽频道到左侧分组，都会先加入“待提交修改”；点击「提交到 GitHub 并自动发布」后写回仓库并刷新公网订阅。URL 默认隐藏，勾选“显示 URL”可查阅复制。</div>
+        <div class="note" style="margin-bottom:10px">频道名回车修正、分组下拉调整、拖动手柄 ⋮⋮ 拖到左侧分组、展开后单条线路“移动”，都会立即更新页面并自动提交写回 GitHub（需配置 Token；未配置请点「提交到 GitHub 并自动发布」）。URL 默认隐藏，勾选“显示 URL”可查阅复制。</div>
         <div class="pending" id="pendingBox">
           <b>待提交修改（<span id="pendingCount">0</span> 项）</b>
           <div id="pendingList" style="margin:6px 0"></div>
@@ -190,7 +195,7 @@ table.resizable td.addr-cell{font:11px/1.5 ui-monospace,Menlo,Consolas,monospace
           <button class="ghost" id="discardBtn">撤销全部</button>
           <span class="note" id="submitNote"></span>
         </div>
-        <table id="tbl"><thead><tr><th title="修正后的规范名称，可直接修改">频道名称-修正维护</th><th title="检索到的原名称 / 载体文件原名称">频道名称-原名称</th><th>分组名称</th><th>来源</th><th>活检情况</th><th>延迟</th><th id="urlTh" style="display:none">URL</th></tr></thead><tbody></tbody></table>
+        <table id="tbl"><thead><tr><th style="width:34px" title="拖动手柄：拖到左侧分组可整频道调组">调整</th><th title="修正后的规范名称，可直接修改">频道名称-修正维护</th><th title="检索到的原名称 / 载体文件原名称">频道名称-原名称</th><th>分组名称</th><th>来源</th><th>活检情况</th><th>延迟</th><th id="urlTh" style="display:none">URL</th></tr></thead><tbody></tbody></table>
         <div class="toolbar" id="pager" style="margin-top:12px"></div>
       </div>
     </div>
@@ -222,6 +227,18 @@ table.resizable td.addr-cell{font:11px/1.5 ui-monospace,Menlo,Consolas,monospace
     <div class="card"><h3>按来源存活率</h3><table><thead><tr><th>来源</th><th>存活率</th><th>线路</th></tr></thead><tbody id="healthSrc"></tbody></table></div>
   </div>
 </main>
+<div id="moveModal" style="display:none">
+  <div class="card">
+    <h3>移动直播源线路</h3>
+    <div class="sub" id="moveInfo"></div>
+    <select id="moveTarget" style="margin-top:10px"></select>
+    <div class="toolbar" style="margin-top:10px">
+      <button id="moveConfirm">移动到选中频道</button>
+      <button class="ghost" id="moveCancel">取消</button>
+      <span class="note">移动后自动写回 GitHub 并刷新公网订阅</span>
+    </div>
+  </div>
+</div>
 <div class="toast" id="toast"></div>
 
 <!-- data.js 以 JS 全局变量提供数据，兼容 file:// 与所有浏览器（不受 fetch/CORS 限制）；
@@ -230,7 +247,8 @@ table.resizable td.addr-cell{font:11px/1.5 ui-monospace,Menlo,Consolas,monospace
 <script src="data.js"></script>
 <script>
 let DATA=(window.__IPTV_DATA__&&window.__IPTV_DATA__.groups)?window.__IPTV_DATA__:{groups:[],subscriptions:[],addresses:{},meta:{},discovery:{}};
-let CURVIEW='addr',CUR='',q='',sf='all',SRCFILTER='',SHOWURL=false,PAGE=0,PAGESIZE=60,EXPANDED=new Set(),PENDING=[],DATAUPDATED=DATA.updated||'',DIRTY=false;
+let CURVIEW='play',CUR='',q='',sf='all',SRCFILTER='',SHOWURL=false,PAGE=0,PAGESIZE=60,EXPANDED=new Set(),PENDING=[],DATAUPDATED=DATA.updated||'',DIRTY=false;
+let AUTO_TIMER=null,POLL_TIMER=null,MOVING=null;
 const REPO='https://github.com/LEEQQFF/TV',TOKEN_KEY='tv_gh_token',API_REPO='/repos/LEEQQFF/TV';
 
 function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';clearTimeout(t._t);t._t=setTimeout(()=>t.style.display='none',2600)}
@@ -274,7 +292,7 @@ function refreshData(){
     if(DATAUPDATED&&d.updated===DATAUPDATED)return;
     DATAUPDATED=d.updated;
     if(PENDING.length||DIRTY){toast('数据已更新，提交修改或点“立即刷新数据”后查看');return}
-    DATA=d;window.__IPTV_DATA__=d;renderMeta();
+    DATA=d;window.__IPTV_DATA__=d;renderAll();toast('数据已更新，页面已同步最新直播源');
   }).catch(()=>{});
 }
 function forceRefresh(){
@@ -319,13 +337,43 @@ function init(){
   document.getElementById('saveTokenBtn').onclick=saveToken;
   document.getElementById('clearTokenBtn').onclick=clearToken;
   document.getElementById('ghToken').onkeydown=e=>{if(e.key==='Enter')saveToken()};
+  document.getElementById('moveConfirm').onclick=confirmStreamMove;
+  document.getElementById('moveCancel').onclick=closeStreamMover;
 }
 
 /* 修改先进入本地待提交队列；配置 GitHub Token 后由 API 自动写回仓库并触发发布。
    未配置 Token 时降级为打开预填 Issue 页，由用户登录 GitHub 手动确认。 */
-function queueOps(ops){
+function queueOps(ops,auto){
   ops.forEach(o=>PENDING.push(o));DIRTY=true;renderPending();
-  toast('已加入待提交队列（共 '+PENDING.length+' 项），点「提交到 GitHub 并自动发布」生效');
+  if(auto){toast('修改已生效，正在自动提交到 GitHub…');scheduleAutoSubmit()}
+  else toast('已加入待提交队列（共 '+PENDING.length+' 项），点「提交到 GitHub 并自动发布」生效');
+}
+/* 维护修正自动写回：Token 已配置时 1.2 秒聚合一次修改并自动提交；
+   未配置 Token 时保留队列并提示手动提交（浏览器无权匿名写仓库）。 */
+function scheduleAutoSubmit(){
+  clearTimeout(AUTO_TIMER);
+  AUTO_TIMER=setTimeout(()=>{
+    if(!PENDING.length)return;
+    if(!token()){
+      document.getElementById('submitNote').textContent='修改已就绪：请填写 GitHub Token 自动写回，或点下方按钮提交';
+      toast('修改已保存，请配置 GitHub Token 后自动上传');return;
+    }
+    submitPending(true);
+  },1200);
+}
+function pollUpdates(){
+  clearInterval(POLL_TIMER);let tries=0;
+  const note=document.getElementById('submitNote');
+  POLL_TIMER=setInterval(()=>{
+    if(PENDING.length){clearInterval(POLL_TIMER);return}
+    if(++tries>24){clearInterval(POLL_TIMER);note.textContent='已提交，机器人正在发布（可随时点“立即刷新数据”）';return}
+    fetchData().then(d=>{
+      if(!d||!d.groups||!d.groups.length||d.updated===DATAUPDATED)return;
+      clearInterval(POLL_TIMER);
+      DATA=d;window.__IPTV_DATA__=d;DATAUPDATED=d.updated;renderAll();
+      note.textContent='已同步最新数据';toast('GitHub 已更新，页面与公网订阅已同步');
+    }).catch(()=>{});
+  },15000);
 }
 function renderPending(){
   const box=document.getElementById('pendingBox'),list=document.getElementById('pendingList');
@@ -360,7 +408,7 @@ function clearToken(){
   document.getElementById('tokenStatus').textContent='未配置：修改需手动在 GitHub 提交；配置后全自动写回';
   toast('Token 已清除');
 }
-async function submitPending(){
+async function submitPending(auto){
   if(!PENDING.length){toast('没有待提交的修改');return}
   const ops=PENDING.map(o=>{const x={...o};delete x._title;return x});
   const title='直播源管理台修改（'+ops.length+'项）';
@@ -368,7 +416,7 @@ async function submitPending(){
   const t=token();
   if(!t){
     const url=REPO+'/issues/new?'+new URLSearchParams({title,labels:'web-edit',body});
-    if(confirm('尚未配置 GitHub Token，将打开 GitHub 提交页。请登录并点击 Submit new issue 后机器人自动写回。是否继续？'))window.open(url,'_blank','noopener');
+    if(auto||confirm('尚未配置 GitHub Token，将打开 GitHub 提交页。请登录并点击 Submit new issue 后机器人自动写回。是否继续？'))window.open(url,'_blank','noopener');
     return;
   }
   const note=document.getElementById('submitNote');note.textContent='正在提交…';
@@ -380,30 +428,38 @@ async function submitPending(){
     });
     if(!r.ok){throw new Error('HTTP '+r.status+' '+(await r.text()).slice(0,120))}
     const j=await r.json();
-    PENDING=[];DIRTY=false;renderPending();note.textContent='Issue #'+j.number+' 已提交';
-    toast('已提交 GitHub Issue #'+j.number+'，机器人正在写回并刷新公网订阅（约 2 分钟）');
+    PENDING=[];DIRTY=false;renderPending();note.textContent='Issue #'+j.number+' 已提交，等待自动发布';
+    toast('已提交 GitHub Issue #'+j.number+'，机器人正在写回并刷新公网订阅');
+    pollUpdates();
   }catch(e){
     note.textContent='提交失败：'+e.message;toast('提交失败：'+e.message);
   }
 }
 function renameChannel(input){
-  const name=input.value.trim();if(!name)return;
-  queueOps([{op:'rename_channel',key:input.dataset.key,name}]);
+  const name=input.value.trim();if(!name){toast('频道名称不能为空');renderList();return}
+  const key=input.dataset.key;let ch=null;
+  (DATA.groups||[]).forEach(g=>g.channels.forEach(c=>{if(channelKey(c)===key)ch=c}));
+  if(!ch||ch.name===name)return;
+  const old=ch.name;ch.name=name;ch.name_maintained=true;
+  renderAll();                       // 改名后立即同步清单、播放、分组等所有视图
+  queueOps([{op:'rename_channel',key,name}],true);
+  toast('已修正「'+old+'」→「'+name+'」，正在自动写回项目');
 }
 function addGroup(){
   const el=document.getElementById('newGroup');const name=el.value.trim();
   if(!name){toast('请输入分组名称');return}
   if(DATA.groups.some(g=>g.name===name)){toast('分组已存在');return}
-  DATA.groups.push({name,channels:[]});el.value='';renderGroups();renderView(CURVIEW);
-  queueOps([{op:'add_group',name}]);
+  DATA.groups.push({name,channels:[]});el.value='';renderAll();
+  queueOps([{op:'add_group',name}],true);toast('已新增分组「'+name+'」，正在写回项目');
 }
 function renameGroup(name){
   const to=prompt('将分组「'+name+'」重命名为：',name);
-  if(!to||to.trim()===name)return;
+  if(!to||!to.trim()||to.trim()===name)return;
   const n=to.trim();
   const g=DATA.groups.find(x=>x.name===name);if(g)g.name=n;
   if(CUR===name)CUR=n;
-  renderView(CURVIEW);queueOps([{op:'rename_group',from:name,to:n}]);
+  renderAll();queueOps([{op:'rename_group',from:name,to:n}],true);
+  toast('分组已重命名为「'+n+'」，正在写回项目');
 }
 function sourceName(u){try{return 'web-'+new URL(u).hostname.slice(0,18)}catch(e){return 'web-source'}}
 function parseManual(text,mode,name){
@@ -435,20 +491,38 @@ function autoDiscover(){
   queueOps([{op:'discover',scope:'all'}]);
 }
 
-/* ---- 在线播放：HLS.js + 原生 HLS 回退 ---- */
+/* ---- 在线播放：选择状态与 DOM 分离，切换线路不再被重绘覆盖 ---- */
 let HLS=null,PLAY_URL='';
+const PLAY={ready:false,channels:[],streams:[],ci:0,si:0,sig:''};
+function sortedStreams(c){
+  const score=s=>(s.official||s.whitelist?0:2)+(s.status==='alive'?0:(s.status==='dead'?4:1));
+  return ((c&&Array.isArray(c.streams))?c.streams:[]).slice()
+    .sort((a,b)=>score(a)-score(b)||((a.ms||9999)-(b.ms||9999)));
+}
+function playSignature(){
+  return document.getElementById('playGroup').value+'|'+
+    playChannels().map(x=>channelKey(x.c)).join('|');
+}
 function initPlayer(){
   const gs=document.getElementById('playGroup');
   const names=(DATA.groups||[]).map(g=>g.name);
   gs.innerHTML='<option value="">全部分组</option>'+names.map(n=>`<option value="${escAttr(n)}">${escapeHtml(n)}</option>`).join('');
-  document.getElementById('playChannel').onchange=fillPlayStreams;
-  document.getElementById('playStream').onchange=fillPlayStreams;
+  document.getElementById('playChannel').onchange=()=>{
+    PLAY.ci=parseInt(document.getElementById('playChannel').value||'0',10)||0;
+    PLAY.si=0;fillPlayStreams();
+  };
+  document.getElementById('playStream').onchange=()=>{
+    PLAY.si=parseInt(document.getElementById('playStream').value||'0',10)||0;
+    updatePlaySelection();                       // 仅更新选中项，绝不重建下拉框
+    const v=document.getElementById('player');
+    if(v&&!v.paused)playCurrent();               // 播放中切换线路立即生效
+  };
   document.getElementById('playBtn').onclick=playCurrent;
-  document.getElementById('playCopyBtn').onclick=()=>{if(PLAY_URL)copyVal(PLAY_URL);else toast('请先选择线路')};
+  document.getElementById('playCopyBtn').onclick=()=>{updatePlaySelection();if(PLAY_URL)copyVal(PLAY_URL);else toast('请先选择线路')};
   document.getElementById('playEpg').href=(DATA.addresses||{}).epg||'e.xml';
-  gs.onchange=fillPlayChannels;
-  gs.dataset.ready='1';
-  fillPlayChannels();
+  gs.onchange=()=>fillPlayChannels(false);
+  gs.dataset.ready='1';PLAY.ready=true;
+  fillPlayChannels(false);
 }
 function playChannels(){
   const g=document.getElementById('playGroup').value;
@@ -456,32 +530,43 @@ function playChannels(){
   (DATA.groups||[]).forEach(x=>{if(g&&x.name!==g)return;x.channels.forEach(c=>out.push({g:x.name,c}))});
   return out;
 }
-function fillPlayChannels(){
-  const list=playChannels(),sel=document.getElementById('playChannel');
-  sel.innerHTML=list.map((x,i)=>`<option value="${i}">${escapeHtml(x.g)} / ${escapeHtml(x.c.name)}</option>`).join('');
+function fillPlayChannels(keep){
+  PLAY.channels=playChannels();
+  const sel=document.getElementById('playChannel');
+  const old=keep?parseInt(sel.value||'0',10):0;
+  sel.innerHTML=PLAY.channels.map((x,i)=>`<option value="${i}">${escapeHtml(x.g)} / ${escapeHtml(x.c.name)}</option>`).join('')||
+    '<option value="">该分组暂无频道</option>';
+  PLAY.ci=Number.isInteger(old)&&old>=0&&old<PLAY.channels.length?old:0;
+  sel.value=PLAY.channels.length?String(PLAY.ci):'';
+  PLAY.si=0;PLAY.sig=playSignature();
   fillPlayStreams();
 }
 function fillPlayStreams(){
-  const list=playChannels(),i=parseInt(document.getElementById('playChannel').value||'0',10);
-  const ch=list[i]&&list[i].c;
-  const ss=ch?visibleStreams(ch):[];
-  document.getElementById('playStream').innerHTML=ss.map((s,j)=>{
+  const ent=PLAY.channels[PLAY.ci];
+  PLAY.streams=sortedStreams(ent&&ent.c);
+  const sel=document.getElementById('playStream');
+  sel.innerHTML=PLAY.streams.map((s,j)=>{
     const tag=s.status==='alive'?'存活':s.status==='dead'?'失效':'未检';
-    return `<option value="${j}">${j+1}. ${tag}${s.official?'·官方':''} ${escapeHtml((s.url||'').slice(0,72))}</option>`;
+    return `<option value="${j}">${j+1}. ${s.official?'官方·':''}${tag} ${escapeHtml((s.url||'').slice(0,64))}</option>`;
   }).join('')||'<option value="">该频道暂无线路</option>';
-  const j=parseInt(document.getElementById('playStream').value||'0',10);
-  const s=ss[j]||ss[0];
+  if(PLAY.si<0||PLAY.si>=PLAY.streams.length)PLAY.si=0;
+  sel.value=PLAY.streams.length?String(PLAY.si):'';
+  updatePlaySelection();
+}
+function updatePlaySelection(){
+  const s=PLAY.streams[PLAY.si]||null,ent=PLAY.channels[PLAY.ci];
   PLAY_URL=s?(s.url||''):'';
-  document.getElementById('playNote').textContent=s
-    ? `当前线路：${PLAY_URL} ・ 状态 ${s.status==='alive'?'存活':s.status==='dead'?'失效':'未检'} ・ 来源 ${(s.sources||[s.src]||[]).join(' / ')}`
-    : '该频道暂无可用线路，可在直播源清单切换其他频道。';
+  const note=document.getElementById('playNote');if(!note)return;
+  note.textContent=s
+    ? `当前频道：${ent?ent.g+' / '+ent.c.name:''} ・ 线路 ${PLAY.si+1}/${PLAY.streams.length} ・ ${PLAY_URL} ・ 状态 ${s.status==='alive'?'存活':s.status==='dead'?'失效':'未检'} ・ 来源 ${(s.sources||[s.src]||[]).join(' / ')}`
+    : (ent?'该频道暂无可用线路，请切换频道或复制其他频道地址。':'请选择分组和频道。');
 }
 function stopPlayer(){
   try{if(HLS){HLS.destroy();HLS=null}}catch(e){}
   const v=document.getElementById('player');if(v){v.pause();v.removeAttribute('src');v.load()}
 }
 function playCurrent(){
-  fillPlayStreams();
+  updatePlaySelection();                          // 用当前真实选择，不重建下拉框
   if(!PLAY_URL){toast('请先选择一条直播源线路');return}
   stopPlayer();
   const v=document.getElementById('player');
@@ -498,9 +583,25 @@ function playCurrent(){
 }
 function renderPlayer(){
   const gs=document.getElementById('playGroup');
-  if(!gs||!gs.dataset.ready){initPlayer();return}
-  if(!gs.options.length){initPlayer();return}
-  fillPlayStreams();
+  if(!gs||!gs.dataset.ready||!gs.options.length||!PLAY.ready){initPlayer();return}
+  const names=(DATA.groups||[]).map(g=>g.name);
+  const opts=Array.from(gs.options).map(o=>o.value).filter(Boolean);
+  if(opts.length!==names.length||opts.some((n,i)=>n!==names[i])){
+    const cur=gs.value;
+    gs.innerHTML='<option value="">全部分组</option>'+names.map(n=>`<option value="${escAttr(n)}">${escapeHtml(n)}</option>`).join('');
+    gs.value=names.includes(cur)?cur:'';
+  }
+  const sig=playSignature();
+  if(sig!==PLAY.sig){fillPlayChannels(true);return}
+  PLAY.channels=playChannels();
+  const cs=document.getElementById('playChannel');
+  const labels=PLAY.channels.map((x,i)=>`<option value="${i}">${escapeHtml(x.g)} / ${escapeHtml(x.c.name)}</option>`).join('')||
+    '<option value="">该分组暂无频道</option>';
+  if(cs.innerHTML!==labels){const keep=cs.value;cs.innerHTML=labels;cs.value=keep}
+  const ent=PLAY.channels[PLAY.ci];
+  PLAY.streams=sortedStreams(ent&&ent.c);
+  if(PLAY.si>=PLAY.streams.length)PLAY.si=0;
+  updatePlaySelection();
 }
 
 function renderMeta(){
@@ -605,7 +706,7 @@ function collectChannels(){
 function renderList(){
   const all=collectChannels(),pages=Math.max(1,Math.ceil(all.length/PAGESIZE));
   if(PAGE>=pages)PAGE=pages-1;if(PAGE<0)PAGE=0;
-  const rows=[];
+  const rows=[],groupNames=DATA.groups.map(x=>x.name);
   all.slice(PAGE*PAGESIZE,(PAGE+1)*PAGESIZE).forEach(({g,c,ci,vs})=>{
     const key=channelKey(c),expanded=EXPANDED.has(key),shown=expanded?vs:vs.slice(0,1);
     shown.forEach(s=>{
@@ -613,21 +714,28 @@ function renderList(){
         `<span class="pill ${s.status}">${s.status==='alive'?'存活':s.status==='dead'?'失效':'未检'}</span>`;
       const src=(s.sources||[]).join(' / ')||s.src||'-';
       const exp=vs.length>1?`<button class="mini" onclick="toggleExpand('${escJs(key)}')" title="展开/收起该频道全部线路">${expanded?'−':'+'+vs.length}</button>`:'';
-      rows.push(`<tr draggable="true" data-g="${escAttr(g.name)}" data-i="${ci}">`+
-        `<td><input class="rowinput" value="${escAttr(c.name)}" data-key="${escAttr(key)}" onchange="renameChannel(this)" onkeydown="if(event.key==='Enter')this.blur()" title="手动维护频道名，回车后加入待提交">${exp}</td>`+
+      const mv=expanded?`<button class="mini" onclick="openStreamMover('${escJs(key)}','${escJs(s.url)}')" title="把这条线路移动到其他频道">移线</button>`:'';
+      const grpSel=`<select class="rowinput" style="width:118px" onchange="moveChannelTo('${escJs(key)}',this.value)" title="直接调整该频道分组">`+
+        groupNames.map(n=>`<option value="${escAttr(n)}"${n===g.name?' selected':''}>${escapeHtml(n)}</option>`).join('')+`</select>`;
+      rows.push(`<tr data-g="${escAttr(g.name)}" data-i="${ci}">`+
+        `<td><span class="drag" draggable="true" title="拖到左侧分组调整归类">⋮⋮</span></td>`+
+        `<td><input class="rowinput" value="${escAttr(c.name)}" data-key="${escAttr(key)}" onchange="renameChannel(this)" onkeydown="if(event.key==='Enter')this.blur()" title="修改频道名，回车立即生效并自动写回">${exp}${mv}</td>`+
         `<td class="src" title="${escAttr(c.name_source||'')}">${escapeHtml(c.name_source||c.name)}</td>`+
-        `<td>${escapeHtml(g.name)}</td><td class="src">${escapeHtml(src)}</td><td>${pill}</td>`+
+        `<td>${grpSel}</td><td class="src">${escapeHtml(src)}</td><td>${pill}</td>`+
         `<td>${typeof s.ms==='number'&&s.ms<9000?s.ms+'ms':'-'}</td>`+
         (SHOWURL?`<td class="url"><button class="mini" data-url="${escAttr(s.url)}" onclick="copyCell(this)">复制</button> ${escapeHtml(s.url)}</td>`:'')+
         `</tr>`);
     });
   });
   const tb=document.querySelector('#tbl tbody');tb.innerHTML=rows.join('')||
-    '<tr><td colspan="7" style="color:var(--muted)">没有匹配的频道</td></tr>';
-  tb.querySelectorAll('tr[draggable]').forEach(tr=>tr.ondragstart=e=>{
-    const g=DATA.groups.find(x=>x.name===tr.dataset.g);
-    const ch=g&&g.channels[parseInt(tr.dataset.i,10)];
-    e.dataTransfer.setData('text/plain',tr.dataset.g+'|'+tr.dataset.i+'|'+(ch?channelKey(ch):''));
+    '<tr><td colspan="8" style="color:var(--muted)">没有匹配的频道</td></tr>';
+  tb.querySelectorAll('.drag').forEach(el=>el.ondragstart=e=>{
+    const tr=el.closest('tr');
+    const srcG=DATA.groups.find(x=>x.name===tr.dataset.g);
+    const ch=srcG&&srcG.channels[parseInt(tr.dataset.i,10)];
+    if(!ch)return;
+    e.dataTransfer.effectAllowed='move';
+    e.dataTransfer.setData('text/plain',tr.dataset.g+'|'+tr.dataset.i+'|'+channelKey(ch));
   });
 }
 function toggleExpand(key){
@@ -644,19 +752,57 @@ function renderPager(){
     `<button class="ghost" onclick="gotoPage(${PAGE+1})" ${PAGE>=pages-1?'disabled':''}>下一页</button>`+
     `<button class="ghost" onclick="gotoPage(${pages-1})" ${PAGE>=pages-1?'disabled':''}>末页</button>`;
 }
+/* 整频道调组：下拉选择与拖动手柄共用同一条可靠路径 */
+function moveChannelTo(key,target){
+  if(!key||!target)return;
+  let ch=null,from='';
+  for(const g of DATA.groups){
+    const i=g.channels.findIndex(c=>channelKey(c)===key);
+    if(i>=0){ch=g.channels[i];from=g.name;g.channels.splice(i,1);break}
+  }
+  if(!ch)return;
+  let dst=DATA.groups.find(g=>g.name===target);
+  if(!dst){dst={name:target,channels:[]};DATA.groups.push(dst)}
+  dst.channels.push(ch);
+  if(CUR&&CUR===from)CUR=target;
+  CUR=target;PAGE=0;renderAll();
+  queueOps([{op:'move_channel',key,group:target}],true);
+  toast('已把频道「'+ch.name+'」调整到「'+target+'」，正在自动写回项目');
+}
 function dropChannel(e,target){
   e.preventDefault();
   const raw=e.dataTransfer.getData('text/plain');if(!raw)return;
-  const [from,iStr,key]=raw.split('|');const ci=parseInt(iStr,10);
-  if(from===target||Number.isNaN(ci))return;
-  const src=DATA.groups.find(g=>g.name===from);
-  if(!src||!src.channels[ci])return;
-  const [ch]=src.channels.splice(ci,1);
-  let dst=DATA.groups.find(g=>g.name===target);
-  if(!dst){dst={name:target,channels:[]};DATA.groups.push(dst)}
-  dst.channels.push(ch);CUR=target;renderView('list');
-  toast(`已将「${ch.name}」归类到 ${target}，请点「提交到 GitHub 并自动发布」`);
-  queueOps([{op:'move_channel',key:key||channelKey(ch),group:target}]);
+  const [from,iStr,key]=raw.split('|');
+  if(from===target||Number.isNaN(parseInt(iStr,10)))return;
+  moveChannelTo(key,target);
+}
+/* 单条直播源线路移动到其他频道（分组随之改变） */
+function openStreamMover(key,url){
+  MOVING={key,url};
+  document.getElementById('moveInfo').textContent='线路：'+url;
+  document.getElementById('moveTarget').innerHTML=flatten().map(x=>
+    `<option value="${escAttr(channelKey(x.c))}"${channelKey(x.c)===key?' selected':''}>${escapeHtml(x.g+' / '+x.c.name)}</option>`).join('');
+  document.getElementById('moveModal').style.display='block';
+}
+function closeStreamMover(){MOVING=null;document.getElementById('moveModal').style.display='none'}
+function confirmStreamMove(){
+  const mv=MOVING;if(!mv)return;
+  const target=document.getElementById('moveTarget').value;
+  if(!target||target===mv.key){toast('请选择其他频道');return}
+  let src=null,tgt=null,group='';
+  DATA.groups.forEach(g=>g.channels.forEach(c=>{
+    const k=channelKey(c);
+    if(k===mv.key)src=c;
+    if(k===target){tgt=c;group=g.name}
+  }));
+  if(!src||!tgt){closeStreamMover();toast('未找到目标频道，请刷新后重试');return}
+  const i=src.streams.findIndex(s=>s.url===mv.url);
+  if(i<0){closeStreamMover();toast('该线路已不存在，请刷新后重试');return}
+  const [st]=src.streams.splice(i,1);
+  if(!tgt.streams.some(s=>s.url===st.url))tgt.streams.push(st);
+  closeStreamMover();renderAll();
+  queueOps([{op:'move_stream',url:mv.url,target,group,target_name:tgt.name}],true);
+  toast('已把线路移动到「'+group+' / '+tgt.name+'」，正在自动写回项目');
 }
 
 function renderRel(){
@@ -705,7 +851,7 @@ function renderHealth(){
   }).join('');
 }
 
-function renderAll(){renderMeta();renderView(CURVIEW);renderPending()}
+function renderAll(){renderMeta();renderPlayer();renderView(CURVIEW);renderPending()}
 function exportJSON(){
   const out={schema:5,updated:new Date().toISOString(),grouping:DATA.groups.map(g=>g.name),groups:DATA.groups};
   const b=new Blob([JSON.stringify(out,null,1)],{type:'application/json'});

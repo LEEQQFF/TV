@@ -71,7 +71,8 @@ def load() -> dict:
             if isinstance(d, dict):
                 for k, v in {
                     "channel_names": {}, "channel_groups": {}, "groups": [],
-                    "group_aliases": {}, "source_adds": [], "source_removals": [], "history": [],
+                    "group_aliases": {}, "source_adds": [], "source_removals": [],
+                    "stream_moves": [], "history": [],
                 }.items():
                     d.setdefault(k, v)
                 return d
@@ -79,7 +80,7 @@ def load() -> dict:
             pass
     return {"schema": 1, "updated": "", "channel_names": {}, "channel_groups": {},
             "groups": [], "group_aliases": {}, "source_adds": [], "source_removals": [],
-            "history": []}
+            "stream_moves": [], "history": []}
 
 
 def source_name(url: str) -> str:
@@ -163,6 +164,22 @@ def apply(ov: dict, ops: list[dict]) -> tuple[int, list[str], bool]:
                 ov["source_removals"].append(name)
                 applied += 1
                 notes.append(f"remove-source:{name}")
+        elif kind == "move_stream":
+            url = clean_text(op.get("url"), 1000)
+            target = clean_text(op.get("target"), 200)
+            group = clean_text(op.get("group"), 40)
+            target_name = clean_text(op.get("target_name"), 60)
+            if url.startswith(("http://", "https://")) and (target or target_name):
+                moves = ov.setdefault("stream_moves", [])
+                entry = {"url": url, "target": target, "group": group,
+                         "target_name": target_name}
+                old = next((m for m in moves if m.get("url") == url), None)
+                if old:
+                    old.update(entry)
+                else:
+                    moves.append(entry)
+                applied += 1
+                notes.append(f"move-stream:{url[:48]} -> {group}/{target_name or target}")
     return applied, notes, need_discover
 
 
