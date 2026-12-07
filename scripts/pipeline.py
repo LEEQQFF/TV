@@ -174,7 +174,8 @@ def source_label(e: dict, url: str) -> str:
     """源名称优先用检索到的原名称 / 载体文件内的原名称，禁止 auto-NN 编号混入。"""
     for key in ("name", "source_name", "title", "origin_name"):
         v = str(e.get(key) or "").strip()
-        if v and not re.fullmatch(r"auto-\d+", v):
+        if v and not re.fullmatch(r"auto-\d+", v) and v.lower() not in (
+                "extm3u", "extinf", "http", "https", "url", "name", "直播源"):
             return v[:60]
     repo = str(e.get("from_repo") or "").strip()
     f = str(e.get("from_file") or "").strip()
@@ -308,6 +309,38 @@ def aggregate(items: list[dict], cfg: dict, name_map: dict, city_map: dict) -> d
     url_index: dict[str, tuple[str, str, dict]] = {}  # url -> (group, name, stream)
     stats = Counter()
 
+    # 同一 URL 可能出现在多个源中。归类代表优先取专题源，避免风景/熊猫频道
+    # 被通用聚合源的来源名覆盖到「网络」或省份组。
+    by_url: dict[str, list[dict]] = defaultdict(list)
+    for it in items:
+        u = str(it.get("url") or "").strip()
+        if u.startswith(("http://", "https://")):
+            by_url[legacy.url_key(u)].append(it)
+
+    # 从专题源建立风景频道名称集合：全网检索到的同名单条线路也归入风景直播
+    scenic_names = {
+        str(x.get("raw_name") or "").strip()
+        for x in items if str(x.get("source") or "").startswith("scenery")
+    }
+    scenic_names = {n for n in scenic_names if n}
+    scenic_urls = {
+        legacy.url_key(str(x.get("url") or ""))
+        for x in items if str(x.get("source") or "").startswith("scenery")
+    }
+
+    def source_priority(x: dict) -> int:
+        src = str(x.get("source") or "")
+        raw_x = str(x.get("raw_name") or "")
+        if (src.startswith("scenery") or raw_x in scenic_names
+                or legacy.url_key(str(x.get("url") or "")) in scenic_urls
+                or "风景" in raw_x or "直播中国" in raw_x):
+            return 0
+        if src.startswith(("ipanda", "panda")) or "熊猫" in raw_x:
+            return 0
+        if src.startswith(("shaanxi", "snrtv")) or "陕西" in raw_x:
+            return 1
+        return 2
+
     for it in items:
         raw = str(it.get("raw_name") or "").strip()
         url = str(it.get("url") or "").strip()
@@ -334,10 +367,17 @@ def aggregate(items: list[dict], cfg: dict, name_map: dict, city_map: dict) -> d
             stats["dedup_url"] += 1
             continue
 
-        grp, canon, tid = classify_channel(raw, it, name_map, city_map)
+        reps = by_url.get(key, [it])
+        rep = min(reps, key=source_priority)
+        rep_raw = str(rep.get("raw_name") or raw).strip()
+        grp, canon, tid = classify_channel(rep_raw, rep, name_map, city_map)
         if not canon:
             stats["skip_unnamed"] += 1
             continue
+        all_sources = list(dict.fromkeys(
+            [str(x.get("source") or "") for x in reps if x.get("source")] + [it["source"]]))
+        is_whitelist = any(bool(x.get("whitelist")) for x in reps)
+        is_prevalidated = any(str(x.get("source")) in prevalidated for x in reps)
 
         host = urlparse(url).netloc.lower()
         is_official = (it.get("builtin_official") or
@@ -345,12 +385,12 @@ def aggregate(items: list[dict], cfg: dict, name_map: dict, city_map: dict) -> d
                        any(h in host for h in OFFICIAL_HOSTS))
         stream = {
             "url": url,
-            "sources": [it["source"]],
+            "sources": all_sources,
             "official": is_official,
-            "whitelist": bool(it.get("whitelist")),
-            "prevalidated": it["source"] in prevalidated,
+            "whitelist": is_whitelist,
+            "prevalidated": is_prevalidated,
             "ip": bool(re.match(r"^\d+\.\d+\.\d+\.\d+", host)),
-            "src": it["source"],
+            "src": rep.get("source", it["source"]),
             "quality": "",
             "label": "",
             "status": "unknown",
@@ -364,8 +404,8 @@ def aggregate(items: list[dict], cfg: dict, name_map: dict, city_map: dict) -> d
                 "id": tid or rg.norm(canon),
                 "uid": hashlib.md5(f"{grp}|{canon}|{url}".encode("utf-8")).hexdigest()[:10],
                 "name": canon,
-                "name_source": str(it.get("raw_name") or raw),
-                "logo": it.get("logo", ""),
+                "name_source": rep_raw,
+                "logo": rep.get("logo") or it.get("logo", ""),
                 "province": it.get("province", "") or (grp if grp in rg.PROVINCE_ORDER else ""),
                 "city": it.get("city", ""),
                 "streams": [],
