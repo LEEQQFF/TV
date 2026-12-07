@@ -220,11 +220,15 @@ def crawl_repo(full_name: str, max_files: int = 12) -> tuple[list[dict], list[st
             text = r.text[:1_500_000]
         except Exception:
             continue
+        # 源名称取载体文件里的首个真实 EXTINF 名称，其次文件名；
+        # 绝不把 #EXTM3U 首行当名称，避免 "EXTM3U" 混入源清单。
+        mm = re.search(r"^#EXTINF[^,]*,([^\r\n]+)", text, re.M)
+        origin = (mm.group(1).strip() if mm else Path(path).stem)[:60]
         for u in URL_RE.findall(text):
             u = u.replace("&amp;", "&")
             if u.startswith("http"):
                 out.append({"url": u, "from_repo": full_name, "from_file": path,
-                            "origin_name": re.sub(r"^#+\s*", "", (text.splitlines() or [""])[0])[:60]})
+                            "origin_name": origin})
         for lr in linked_repos(text):
             if lr != full_name and lr not in links:
                 links.append(lr)
