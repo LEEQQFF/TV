@@ -247,7 +247,8 @@ def load_dynamic_sources(cfg: dict) -> list[dict]:
 
 
 # ---------------------------------------------------------------- 归类
-def classify_channel(name: str, item: dict, name_map: dict, city_map: dict) -> tuple[str, str, str]:
+def classify_channel(name: str, item: dict, name_map: dict, city_map: dict,
+                     force_group: str = "") -> tuple[str, str, str]:
     """返回 (分组名, 规范频道名, tvg_id)。
 
     先经 names.canonical 把上游 raw 名翻译/修正为国内规范频道名，再归类。
@@ -265,10 +266,10 @@ def classify_channel(name: str, item: dict, name_map: dict, city_map: dict) -> t
         return "", "", ""
     src = str(item.get("source") or "")
     # 熊猫直播 / 风景直播按来源优先归类，避免被行政名称误判
+    if force_group == "风景直播" or src.startswith("scenery") or "风景" in canon or "直播中国" in canon:
+        return "风景直播", canon, rg.norm(canon)
     if src.startswith(("ipanda", "panda")) or canon.startswith("熊猫"):
         return "熊猫直播", canon, rg.norm(canon)
-    if src.startswith("scenery") or "风景" in canon or "直播中国" in canon:
-        return "风景直播", canon, rg.norm(canon)
     s = rg.simplify(canon)
 
     # 央视主频道 CCTV1-17 / CCTV+1..3，按序号
@@ -370,7 +371,11 @@ def aggregate(items: list[dict], cfg: dict, name_map: dict, city_map: dict) -> d
         reps = by_url.get(key, [it])
         rep = min(reps, key=source_priority)
         rep_raw = str(rep.get("raw_name") or raw).strip()
-        grp, canon, tid = classify_channel(rep_raw, rep, name_map, city_map)
+        force_group = ("风景直播" if (legacy.url_key(url) in scenic_urls
+                                   or rep_raw in scenic_names
+                                   or str(rep.get("source") or "").startswith("scenery")
+                                   or "风景" in rep_raw) else "")
+        grp, canon, tid = classify_channel(rep_raw, rep, name_map, city_map, force_group)
         if not canon:
             stats["skip_unnamed"] += 1
             continue
