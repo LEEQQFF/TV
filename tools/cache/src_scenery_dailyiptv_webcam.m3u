@@ -1,0 +1,10 @@
+#EXTM3U
+#EXTENC: UTF-8
+# Generated: 2026-12-07 06:06:04 UTC
+# Updated: 2026-12-07 06:06:04
+# Title: 景区慢直播
+# Total Channels: 1
+# For personal testing only.
+
+#EXTINF:-1 tvg-name="熊猫直播" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/熊猫直播.png" group-title="央视频道",熊猫直播 # Tier:B Score:6
+https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda1000_2/index.m3u8

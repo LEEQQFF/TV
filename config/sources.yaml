@@ -1,0 +1,268 @@
+# ============================================================
+# IPTV 直播源聚合配置
+# 每个 source 的 urls 按顺序尝试，任一成功即停（镜像回退）。
+# GitHub Actions 运行环境可直连 raw.githubusercontent.com；
+# 本地/国内环境优先走自有域名镜像。
+# ============================================================
+
+settings:
+  # 每个频道最多保留的接口数（官方直采置顶 + 多源交叉验证排序）
+  max_urls_per_channel: 3
+  # 台标模板（{id} 替换为 tvg-id）
+  logo_template: "https://tb.zbds.top/logo/{id}.png"
+  # 是否保留无法归入 央视/卫视/地方 的频道（如港澳台、海外中文台）
+  include_other: false
+  # 频道名黑名单关键词（命中即剔除）
+  exclude_keywords: ["购物", "广告", "测试", "导视", "博彩", "占位", "支持作者"]
+  # 已在国内完成测速验效的上游项目：其央视/卫视接口即使境外测活失败也保留为备用线路
+  prevalidated_sources: ["guovin-iptv-api"]
+  # 官方/电视台自营 CDN 域名（命中则排序优先）
+  official_domains:
+    - cctv.com
+    - cntv.cn
+    - yangshipin.cn
+    - cztv.com
+    - jlntv.cn
+    - juyun.tv
+    - brtvcloud.com
+    - wasu.cn
+    - miguvideo.com
+    - cmvideo.cn
+    - hoolo.tv
+    - tvhuan.com
+    - kankanlive.com
+    - jstv.com
+    - zrtg.com
+    - sdtv.com.cn
+    - hnntv.cn
+    - hbtv.com.cn
+    - gdtv.cn
+    - scgc.tv
+    - cqtv.cn
+    - xjtvs.com.cn
+    - nmtv.cn
+    - lntv.com.cn
+    - jilintv.cn
+    - hljtv.com
+    - ahtv.cn
+    - fjtvs.com
+    - jxtv.com.cn
+    - sxtvs.com
+    - gstv.com.cn
+    - qhbtv.com
+    - nxtv.com.cn
+    - xjtvs.com
+    - tibet.cn
+    - yntv.cn
+    - gzstv.com
+    - gxntv.com.cn
+    - hainantv.com
+    - hebtv.com
+    - sxrtv.com
+    - sjtv.cn
+    - snrtv.com
+    - cnwest.com
+    - ysp.cctv.cn
+    - cctvplus.com
+    - cgtn.com
+
+  probe:
+    enabled: true
+    timeout: 8          # 单接口测活超时（秒）
+    workers: 32         # 并发数
+    max_per_channel: 8  # 每频道最多送测接口数（控制总耗时）
+    # 存活率低于该值时，判定运行环境网络受限，跳过过滤只排序
+    min_alive_ratio: 0.05
+
+  epg:
+    keep_days: 3        # 节目单保留天数（今天起向后）
+    urls:
+      - "http://epg.51zmt.top:8000/e.xml"
+      - "https://live.fanmingming.com/e.xml"
+      - "https://raw.githubusercontent.com/fanmingming/live/main/e.xml"
+      - "https://ghgo.xyz/raw.githubusercontent.com/fanmingming/live/main/e.xml"
+
+sources:
+  # ---- 社区长期维护聚合项目（本身持续跟踪官方公开流） ----
+  - name: vbskycn-ipv4
+    urls:
+      - "https://live.zbds.top/tv/iptv4.m3u"
+      - "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u"
+
+  - name: vbskycn-ipv6
+    urls:
+      - "https://live.zbds.top/tv/iptv6.m3u"
+      - "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv6.m3u"
+
+  - name: fanmingming-ipv6
+    urls:
+      - "https://live.fanmingming.com/tv/m3u/ipv6.m3u"
+      - "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u"
+
+  - name: fanmingming-ipv4
+    urls:
+      - "https://live.fanmingming.com/tv/m3u/ipv4.m3u"
+      - "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv4.m3u"
+
+  - name: iptv-org-cn
+    urls:
+      - "https://iptv-org.github.io/iptv/countries/cn.m3u"
+
+  - name: yuanzl77
+    urls:
+      - "https://raw.githubusercontent.com/yuanzl77/IPTV/main/live.m3u"
+      - "http://175.178.251.183:6689/live.m3u"
+
+  - name: guovin-iptv-api
+    urls:
+      - "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+      - "https://ghgo.xyz/raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+
+  # ---- 陕西省级官方动态源（SNRTV 接口每次运行实时解析） ----
+  - name: snrtv-official
+    type: snrtv
+
+  # ---- 第二轮深度检索新增聚合源 ----
+  - name: yuechan-live
+    urls:
+      - "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u"
+
+  - name: suxuang-ipv4
+    urls:
+      - "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u"
+
+  - name: suxuang-ipv6
+    urls:
+      - "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv6.m3u"
+
+  - name: imdazui-1300
+    urls:
+      - "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/1300%E4%B8%AA%E7%9B%B4%E6%92%AD%E6%BA%90%E5%85%A8%E9%83%A8%E6%9C%89%E6%95%88%E3%80%90%E5%85%A8%E9%83%A84k%E8%80%81%E7%94%B5%E8%84%91%E5%88%AB%E7%94%A8%E3%80%91.m3u8"
+
+  - name: hujingguang-chinaiptv
+    urls:
+      - "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/grouped.m3u8"
+
+  - name: yang1989-gather
+    urls:
+      - "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u"
+
+  # ---- 央视频官方直采（CCTV 全频道 + 全部卫视 + CGTN，每次运行实时生成） ----
+  - name: yangshipin-official
+    type: ysp
+
+  # ---- 官方固定公开流补充位（已验证长期稳定） ----
+  # 说明：央视/卫视官网直播页流地址普遍带动态鉴权，无法长期稳定直抓；
+  # 上方 ysp/snrtv 动态源每次运行实时解析官方流。此处收录已验证的固定官方流。
+  - name: official-fixed
+    type: fixed
+    entries:
+      - name: "CCTV+1"
+        url: "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8"
+      - name: "CCTV+2"
+        url: "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8"
+      - name: "CCTV+3"
+        url: "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL3.smil/playlist.m3u8"
+      - name: "CGTN法语"
+        url: "https://news.cgtn.com/resource/live/french/cgtn-f.m3u8"
+      - name: "CGTN阿语"
+        url: "https://news.cgtn.com/resource/live/arabic/cgtn-a.m3u8"
+      - name: "CGTN俄语"
+        url: "https://news.cgtn.com/resource/live/russian/cgtn-r.m3u8"
+      - name: "浙江卫视"
+        url: "https://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8"
+      - name: "浙江钱江都市"
+        url: "https://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8"
+      - name: "吉林卫视"
+        url: "https://stream2.jlntv.cn/jlws/sd/live.m3u8"
+      - name: "白城新闻综合"
+        url: "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8"
+
+  # ---- SparkTV 默认订阅地址清单（11 个唯一公开源，2026-11-25）----
+  # 来自 SparkTV/app/src/main/java/com/spark/tv/data/ChannelRepository.kt
+  # 由 SparkTV-默认订阅地址清单.md 汇总去重；与上方源互补，URL 级去重。
+  - name: sparktv-bestfan-all
+    urls: ["https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all_status.m3u8"]
+  - name: sparktv-bestfan-province
+    urls: ["https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_province_status.m3u8"]
+  - name: sparktv-bestfan-cctv
+    urls: ["https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_cctv_status.m3u8"]
+  - name: sparktv-yang1989-gather
+    urls: ["https://raw.githubusercontent.com/yanG-1989/m3u/main/Gather.m3u"]
+  - name: sparktv-suxuang-ipv4
+    urls: ["https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u"]
+  - name: sparktv-vbskycn-ipv4
+    urls: ["https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u"]
+  - name: sparktv-iptvorg-cn
+    urls: ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u"]
+  - name: sparktv-iptvorg-page
+    urls: ["https://iptv-org.github.io/iptv/countries/cn.m3u"]
+  - name: sparktv-ssili126
+    urls: ["https://raw.githubusercontent.com/ssili126/tv/main/itvlist.m3u"]
+  - name: sparktv-guovin-api
+    urls: ["https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"]
+  - name: sparktv-bestk
+    urls: ["https://raw.githubusercontent.com/bestK/iptv/main/iptv.m3u"]
+
+  # ---- 内置离线频道库（channels.json，SparkTV assets 2026-11-17）----
+  # 作为一路源参与聚合：其频道与线路进入统一去重/归类/检活/置顶流水线。
+  - name: builtin-channels-json
+    type: builtin
+    path: channels.json
+
+# ============================================================
+# TV 项目专属源：陕西全省 / 熊猫直播 / 风景直播 / 社区深度检索
+# 全部沿用统一流水线：去重 -> 名称修正 -> 归类 -> 严格检活 -> 官方置顶
+# ============================================================
+
+  # ---- 陕西省级与市县频道（官方网页解析 + 社区专题清单） ----
+  - name: shaanxi-snrtv-web
+    type: snrtv
+  - name: shaanxi-yuanxin-m3u
+    urls:
+      - "https://raw.githubusercontent.com/yuanxin69/m3u/master/dft/sx.m3u"
+  - name: shaanxi-suxuang-archive
+    urls:
+      - "https://raw.githubusercontent.com/suxuang/myIPTV/main/back/%E9%99%95%E8%A5%BF.m3u"
+  - name: shaanxi-imdazui-mobile
+    urls:
+      - "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E9%99%95%E8%A5%BF%E7%A7%BB%E5%8A%A8.m3u"
+  - name: shaanxi-imdazui-telecom
+    urls:
+      - "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E9%99%95%E8%A5%BF%E7%94%B5%E4%BF%A1.m3u"
+  - name: shaanxi-imdazui-local
+    urls:
+      - "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E9%99%95%E8%A5%BF%E5%9C%B0%E6%96%B9%E5%8F%B0.m3u"
+
+  # ---- 熊猫直播（iPanda 官网公开机位，实时解析官方 Ali 流） ----
+  - name: ipanda-official-web
+    type: ipanda
+  - name: panda-gitee-community
+    urls:
+      - "https://gitee.com/bighello/iptv2024/raw/master/panda.m3u"
+
+  # ---- 风景直播 / 直播中国（景区慢直播） ----
+  - name: scenery-live-china
+    urls:
+      - "https://raw.githubusercontent.com/kilvn/iptv/master/live-china.m3u"
+      - "https://kilvn.github.io/iptv/live-china.m3u"
+  - name: scenery-imdazui-2025
+    urls:
+      - "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%85%A8%E5%9B%BD%E6%99%AF%E5%8C%BA%E6%BA%902025.m3u"
+  - name: scenery-yifoo
+    urls:
+      - "https://raw.githubusercontent.com/yifoo/autoiptv/main/categories/%E7%9B%B4%E6%92%AD%E4%B8%AD%E5%9B%BD.m3u"
+  - name: scenery-dailyiptv-webcam
+    urls:
+      - "https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/webcam.m3u"
+
+  # ---- 社区长期维护聚合项目（深度检索补充） ----
+  - name: community-akiralereal
+    urls:
+      - "https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV.m3u"
+  - name: community-zilong7728
+    urls:
+      - "https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/best_sorted.m3u"
+  - name: community-dailyiptv-full
+    urls:
+      - "https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/full_validated.m3u"

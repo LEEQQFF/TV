@@ -1,0 +1,15 @@
+#EXTM3U
+##EXT-X-VERSION:3
+#EXT-X-ALLOW-CACHE:YES
+#EXT-X-TARGETDURATION:6
+#EXT-X-MEDIA-SEQUENCE:14258535
+#EXTINF:5, no desc
+live_135_1_14258531.ts?key=txiptv&key2=14258531
+#EXTINF:5, no desc
+live_135_1_14258532.ts?key=txiptv&key2=14258532
+#EXTINF:5, no desc
+live_135_1_14258533.ts?key=txiptv&key2=14258533
+#EXTINF:5, no desc
+live_135_1_14258534.ts?key=txiptv&key2=14258534
+#EXTINF:5, no desc
+live_135_1_14258535.ts?key=txiptv&key2=14258535

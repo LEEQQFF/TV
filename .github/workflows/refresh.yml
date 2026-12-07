@@ -1,0 +1,87 @@
+name: TV 10分钟滚动维护（深度检索/去重/归类/检活/发布）
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: tv-iptv-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python 与依赖
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+
+      - name: 订阅地址深度检索 / 监测修正（约每小时全量一次）
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          NOW=$(date +%s)
+          LAST=$(cat output/last-full.txt 2>/dev/null || echo 0)
+          if [ $((NOW-LAST)) -ge 3300 ]; then
+            echo "执行全量深度检索：仓库树 + README 下钻 + 全网检索 + 源内直播解析"
+            python scripts/discover.py --full && echo "$NOW" > output/last-full.txt
+          else
+            python scripts/discover.py --light
+          fi
+
+      - name: EPG 节目单刷新
+        run: python scripts/fetch_epg.py
+
+      - name: 滚动刷新（抓取→聚合→去重→名称修正→归类→严格检活→官方置顶→导出）
+        run: python scripts/pipeline.py
+
+      - name: 提交全链条产物
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "本次无变化"
+          else
+            git commit -m "TV 10分钟滚动更新 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase -X ours origin main
+            git push origin HEAD:main
+          fi
+
+      - name: 组装 Pages 站点
+        run: |
+          rm -rf _site && mkdir -p _site
+          cp -r output/. _site/
+          cp web/index.html web/data.json web/data.js _site/
+          mkdir -p _site/web
+          cp web/index.html web/data.json web/data.js _site/web/
+          cp tv.m3u _site/tv.m3u
+          cp tv-all.m3u _site/tv-all.m3u
+          cp output/e.xml _site/e.xml
+
+      - name: 配置 Pages
+        uses: actions/configure-pages@v5
+
+      - name: 上传 Pages 产物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: 部署到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
