@@ -1,48 +1,17 @@
 {
  "schema": 1,
- "updated": "2026-12-09T00:54:23+08:00",
+ "updated": "2026-12-09T01:44:17+08:00",
  "repos": [
   "vbskycn/iptv",
   "fanmingming/live",
   "iptv-org/iptv",
   "yuanzl77/IPTV",
-  "Guovin/iptv-api",
-  "YueChan/Live",
-  "suxuang/myIPTV",
-  "imDazui/Tvlist-awesome-m3u-m3u8",
-  "hujingguang/ChinaIPTV",
-  "YanG-1989/m3u",
-  "best-fan/iptv-sources",
-  "ssili126/tv",
-  "bestK/iptv",
-  "yuanxin69/m3u",
-  "kilvn/iptv",
-  "yifoo/autoiptv",
-  "mymsnn/DailyIPTV",
-  "akiralereal/iptv",
   "iptv-org/awesome-iptv",
   "iptv-org/epg",
   "iptv-org/database",
   "iptv-org/api",
   "yuanzl77/IPTV.git",
-  "zhimin-dev/iptv-checker",
-  "Cigaras/IPTV.bundle",
-  "EvilCult/iptv-m3u-maker",
-  "BellezaEmporium/IPTV_Exception",
-  "best-fan/iptv-sources.svg",
-  "kaige-cai/live",
-  "BurningC4/Chinese-IPTV",
-  "andandroidor/ourtv",
-  "hxh19950701/WebViewTvLive",
-  "Eanya-Tonic/CCTV_Viewer",
-  "yaoxieyoulei/mytv-android",
-  "Kimentanm/aptv",
-  "4gray/iptvnator",
-  "akiralereal/iptv.git",
-  "iptv-org/epg.git",
-  "EvilCult/iptv-m3u-maker.git",
-  "EvilCult/iptv-m3u-player",
-  "SoPudge/kodi_iptv_epg"
+  "zhimin-dev/iptv-checker"
  ],
  "entries": [
   {
@@ -1520,6 +1489,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "vbskycn/iptv",
+   "from_file": "tv/iptv4.m3u",
+   "direct": false,
+   "name": "CCTV5+",
+   "origin_name": "CCTV5+",
+   "last_ok": "2026-12-09T01:44:17+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
    "enabled": false,
    "items": 1,
@@ -1660,6 +1641,18 @@
    "direct": false,
    "name": "",
    "last_ok": "2026-11-27T00:12:01+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "vbskycn/iptv",
+   "from_file": "tv/iptv4.m3u",
+   "direct": false,
+   "name": "CCTV5+",
+   "origin_name": "CCTV5+",
+   "last_ok": "2026-12-09T01:44:17+08:00",
    "fail_count": 0
   },
   {
