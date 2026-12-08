@@ -128,7 +128,7 @@
 网络,IHOT爱都市,IHOT爱都市,2,0,2,0,,ihot爱都市,c9f7c9c3ab
 网络,IHOT爱青春,IHOT爱青春,2,0,2,0,,ihot爱青春,550ffb3a14
 网络,iNews新闻台,iNews新闻台,1,0,1,0,,inews新闻台,90c856208f
-网络,ION,Dubai One,4,1,3,0,http://hwapi.yntv.net/ew265l/848y54.m3u8,ion,1742568b4e
+网络,ION,Dubai One,5,1,4,0,http://hwapi.yntv.net/ew265l/848y54.m3u8,ion,1742568b4e
 网络,ION Plus,ION Plus,1,0,1,0,,ionplus,6a2c5b836f
 网络,IPTV4K,IPTV4K,1,0,1,0,,iptv4k,5e523393f5
 网络,J2,J2,3,0,3,0,,j2,cf67f54430
@@ -648,6 +648,7 @@
 网络,春晚2021,春晚2021,1,0,1,0,,春晚2021,b52bd746ef
 网络,春晚2022,春晚2022,1,0,1,0,,春晚2022,e15467e2b2
 网络,春晚2025,春晚2025,1,1,0,1,https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8,春晚2025,9dd50f54ce
+网络,春晚2026,春晚2026,1,0,1,0,,春晚2026,62ae237e1d
 网络,景东电视台,景东电视台,1,0,1,0,,景东,39a11bb8b2
 网络,景谷电视台,景谷电视台,1,0,1,0,,景谷,98e24a24ac
 网络,智慧教育,智慧教育,1,0,1,0,,智慧教育,057f31a2f7
@@ -838,7 +839,7 @@
 网络,金庸武侠,金庸武侠,2,0,2,0,,金庸武侠,d036d6e60a
 网络,金枝欲孽,金枝欲孽,2,0,2,0,,金枝欲孽,07409de7fc
 网络,金牌综艺,金牌综艺,2,0,2,0,,金牌综艺,91a3b5fb1f
-网络,金鹰卡通,金鹰卡通,28,9,17,0,http://124.228.160.3:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0,金鹰卡通,7c8746f549
+网络,金鹰卡通,金鹰卡通,29,10,17,0,http://124.228.160.3:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0,金鹰卡通,7c8746f549
 网络,金鹰纪实,金鹰纪实,15,2,13,0,"https://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NjY0ODQzNiZ1dWlkPWU2Y2Y1ZDU2NmI5MzZhMGQxMzgzYzViM2RhM2JjOWFmLTZhMGUyNjM3JnM9NGNiOTU0MDFlMjkyNGRiZDdjM2FlNzAwZjYxMzFlOTQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYJSMPP360.m3u8",金鹰纪实,3a87077b06
 网络,鉴证实录,鉴证实录,2,0,2,0,,鉴证实录,08320a171f
 网络,铁齿铜牙纪晓岚,铁齿铜牙纪晓岚,2,0,2,0,,铁齿铜牙纪晓岚,dc26b0d6ae

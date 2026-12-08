@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:37:48+08:00",
+ "updated": "2026-12-09T07:40:51+08:00",
  "mode": "full",
  "repos": [
   "vbskycn/iptv",
@@ -46,10 +46,10 @@
   "EvilCult/iptv-m3u-player",
   "SoPudge/kodi_iptv_epg"
  ],
- "candidates": 16573,
+ "candidates": 16566,
  "stream_candidates": 0,
  "validated": 100,
- "valid": 7,
+ "valid": 14,
  "repaired": [],
  "fail_samples": [
   {
@@ -76,71 +76,6 @@
    "url": "http://1.31.80.38:180/livestream3/playlist.m3u8",
    "reason": "ConnectTimeout",
    "from_repo": "imDazui/Tvlist-awesome-m3u-m3u8"
-  },
-  {
-   "url": "http://101.66.198.48:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
-  },
-  {
-   "url": "http://101.66.199.201:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
-  },
-  {
-   "url": "http://101.66.199.201:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
-  },
-  {
-   "url": "http://101.66.199.201:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
-  },
-  {
-   "url": "http://101.66.199.46:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
-  },
-  {
-   "url": "http://101.66.199.46:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
-  },
-  {
-   "url": "http://101.66.199.46:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
-  },
-  {
-   "url": "http://101.66.199.46:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
-  },
-  {
-   "url": "http://101.66.199.46:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
-  },
-  {
-   "url": "http://101.66.199.46:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
-  },
-  {
-   "url": "http://101.66.199.46:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
-  },
-  {
-   "url": "http://101.66.199.46:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
-  },
-  {
-   "url": "http://101.66.199.46:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ReadTimeout",
-   "from_repo": "best-fan/iptv-sources"
   },
   {
    "url": "http://103.233.191.134:1935/ch1/ch1.live/playlist.m3u8",
@@ -199,6 +134,71 @@
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0107_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectTimeout",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
    "reason": "ConnectTimeout",
    "from_repo": "ssili126/tv"
   }
@@ -710,6 +710,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://101.66.198.48:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-09T07:40:51+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://101.66.198.48:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
    "enabled": false,
    "items": 1,
@@ -903,18 +915,6 @@
   },
   {
    "url": "http://101.66.198.68:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "enabled": false,
-   "items": 1,
-   "from_repo": "best-fan/iptv-sources",
-   "from_file": "cn_all.m3u8",
-   "direct": false,
-   "name": "EXTM3U",
-   "origin_name": "EXTM3U",
-   "last_ok": "2026-12-07T20:16:02+08:00",
-   "fail_count": 0
-  },
-  {
-   "url": "http://101.66.198.68:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0",
    "enabled": false,
    "items": 1,
    "from_repo": "best-fan/iptv-sources",
