@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-09T05:35:46+08:00",
+ "updated": "2026-12-09T06:37:48+08:00",
  "repos": [
   "vbskycn/iptv",
   "fanmingming/live",
@@ -1030,6 +1030,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://107.150.60.122/live/cctv11hd.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-09T06:37:48+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://107.150.60.122/live/cctv12hd.m3u8",
    "enabled": false,
    "items": 1,
@@ -1054,6 +1066,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://107.150.60.122/live/cctv4hd.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-09T06:37:48+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://107.150.60.122/live/hawshd.m3u8",
    "enabled": false,
    "items": 1,
@@ -1066,6 +1090,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://107.150.60.122/live/nmgws.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-09T06:37:48+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://107.150.60.122/live/nxws.m3u8",
    "enabled": false,
    "items": 1,
@@ -1075,6 +1111,18 @@
    "name": "CCTV1",
    "origin_name": "CCTV1",
    "last_ok": "2026-12-07T21:43:17+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://107.150.60.122/live/qhws.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-09T06:37:48+08:00",
    "fail_count": 0
   },
   {
@@ -1099,6 +1147,30 @@
    "name": "CCTV1",
    "origin_name": "CCTV1",
    "last_ok": "2026-12-07T21:43:17+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://107.150.60.122/live/sxwshd.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-09T06:37:48+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://110.72.84.44:808/hls/1/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-09T06:37:48+08:00",
    "fail_count": 0
   },
   {
@@ -1411,6 +1483,18 @@
    "name": "CCTV1",
    "origin_name": "CCTV1",
    "last_ok": "2026-12-07T21:43:17+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://110.72.84.64:808/hls/42/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-09T06:37:48+08:00",
    "fail_count": 0
   },
   {
