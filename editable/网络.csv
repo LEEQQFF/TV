@@ -1,6 +1,6 @@
 ﻿分组,频道名称-维护,频道名称-源名,线路数,存活,失效,官方,最佳线路,ID,UID
 网络,高清频道,High Channel TV (1080p),1,0,1,0,,,e86d1c0f1c
-网络,高清,CCTV-4K 高清,1,0,1,1,,,e8404c6e71
+网络,高清,高清,1,0,1,1,,,e8404c6e71
 网络,&Flix,&Flix HD,1,0,1,0,,&flix,7b86fa99ca
 网络,1983年春晚,1983年春晚,1,0,1,0,,1983年春晚,d49c86ca6c
 网络,1984年春晚,1984年春晚,1,0,1,0,,1984年春晚,cc7403c8e4
@@ -97,8 +97,7 @@
 网络,France 24 English,France 24 English,1,0,1,0,,france24english,f2bedb6484
 网络,France 24 Français,France 24 Français,1,1,0,0,https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8,france24français,52463512ba
 网络,GB News,GB News,1,0,1,0,,gbnews,b73aa5d1fa
-网络,GOOD TV真理台,GOOD TV CH2 真理台 (720p),1,0,1,0,,goodtv真理台,af677a48bb
-网络,GOOD TV综合台,GOOD TV CH1 綜合台 (720p) [Not 24/7],1,0,1,0,,goodtv综合台,bd7c9abd79
+网络,GOOD TV,GOOD TV真理台,2,0,2,0,,goodtv,fc7c118601
 网络,HBO SIG,HBO SIG,1,0,1,0,,hbosig,e9cf3d800f
 网络,HOME4K,HOME4K,1,0,1,0,,home4k,d7af1b9521
 网络,IHOT爱世界,IHOT爱世界,2,0,2,0,,ihot爱世界,05650df264
@@ -129,7 +128,7 @@
 网络,IHOT爱都市,IHOT爱都市,2,0,2,0,,ihot爱都市,c9f7c9c3ab
 网络,IHOT爱青春,IHOT爱青春,2,0,2,0,,ihot爱青春,550ffb3a14
 网络,iNews新闻台,iNews新闻台,1,0,1,0,,inews新闻台,90c856208f
-网络,ION,Chuxiong News Channel [Not 24/7],5,1,4,0,http://hwapi.yntv.net/ew265l/848y54.m3u8,ion,d630d5cc06
+网络,ION,Dubai One,4,1,3,0,http://hwapi.yntv.net/ew265l/848y54.m3u8,ion,1742568b4e
 网络,ION Plus,ION Plus,1,0,1,0,,ionplus,6a2c5b836f
 网络,IPTV4K,IPTV4K,1,0,1,0,,iptv4k,5e523393f5
 网络,J2,J2,3,0,3,0,,j2,cf67f54430
@@ -291,7 +290,7 @@
 网络,人在囧途之泰囧,人在囧途之泰囧,1,0,1,0,,人在囧途之泰囧,23307d1f85
 网络,人在囧途之港囧,人在囧途之港囧,1,0,1,0,,人在囧途之港囧,0c56779865
 网络,人文纪录,Documentary Humanities Channel (1080p),1,0,1,0,,人文纪录,4b2fc9466c
-网络,今日俄罗斯,BRTV Kaku Childrens Channel,13,2,11,0,https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8,今日俄罗斯,37db48d59f
+网络,今日俄罗斯,RT DE,13,2,11,0,https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8,今日俄罗斯,57e4df29f3
 网络,今日俄罗斯新闻,RT News,1,0,1,0,,今日俄罗斯新闻,063a514f2b
 网络,今日俄罗斯法语,RT Français,1,1,0,0,https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8,今日俄罗斯法语,031f570dbc
 网络,今日俄罗斯纪录,RT Documentary,2,2,0,0,https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8,今日俄罗斯纪录,c833cc7ba7
@@ -336,7 +335,7 @@
 网络,变形金刚合集,变形金刚合集,2,0,2,0,,变形金刚合集,746b5d59e4
 网络,古装剧场,古装剧场,2,0,2,0,,古装剧场,d59a5b7a6a
 网络,古装武侠,古装武侠,1,0,1,0,,古装武侠,9fdab258a5
-网络,台球,CCTV-Billiards (1080p),7,2,5,0,http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226956/index.m3u8,台球,17e72db421
+网络,台球,央视台球,7,2,5,0,http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226956/index.m3u8,台球,5461bd0dd1
 网络,名侦探柯南,名侦探柯南,2,0,2,0,,名侦探柯南,5dfa4e2d03
 网络,周杰伦MV,周杰伦MV,1,0,1,0,,周杰伦mv,5d9df4bc72
 网络,咪咕,咪咕直播,38,0,8,0,,咪咕,0da4ed2ff0
@@ -480,7 +479,7 @@
 网络,哒啵电竞,哒啵电竞,2,0,2,0,,哒啵电竞,504ccb619c
 网络,哒啵赛事,哒啵赛事,2,0,2,0,,哒啵赛事,45454de805
 网络,唐诡之西行,唐诡之西行,2,0,2,0,,唐诡之西行,9fed8e8f83
-网络,唯心电视,唯心電視 (480p),1,1,0,0,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8,唯心电视,8b1b96d2a4
+网络,唯心电视,唯心电视,1,1,0,0,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8,唯心电视,8b1b96d2a4
 网络,喜剧现场,NextUp Live Comedy,1,0,1,0,,喜剧现场,83b5fab475
 网络,喜羊羊与灰太狼,喜羊羊与灰太狼,2,0,2,0,,喜羊羊与灰太狼,12b92df20e
 网络,嘉佳卡通,嘉佳卡通,7,1,6,0,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226227/index.m3u8,嘉佳卡通,b9e0720c8f
@@ -555,7 +554,7 @@
 网络,大秦赋,大秦赋,2,0,2,0,,大秦赋,013140985d
 网络,大立电视台,大立电视台,1,0,1,0,,大立,ed2d3821e0
 网络,天使之声中文,Angel TV Chinese (720p),1,1,0,0,https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8,天使之声中文,345208e5c9
-网络,天才GO,Genius Go Go Go,1,0,1,0,,天才go,de70ccbedc
+网络,天才GO,天才GO,1,0,1,0,,天才go,de70ccbedc
 网络,天映,天映频道(粵),1,0,1,0,,天映,e5a74bf5eb
 网络,天映经典,天映经典,3,0,3,0,,天映经典,261be3d071
 网络,天空新闻,Sky News,6,3,3,0,https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8,天空新闻,c96eae4d20
@@ -570,7 +569,7 @@
 网络,孟连电视台,孟连电视台,1,0,1,0,,孟连,8cddc76f92
 网络,宇宙科幻合集,宇宙科幻合集,1,0,1,0,,宇宙科幻合集,65210c3733
 网络,完美游戏,完美游戏 (1080p) [Not 24/7],1,0,1,0,,完美游戏,8fd51b8f7e
-网络,宠物俱乐部,Pet Club TV,2,0,2,0,,宠物俱乐部,cbfd2c7775
+网络,宠物俱乐部,宠物俱乐部,2,0,2,0,,宠物俱乐部,cbfd2c7775
 网络,家居plus,HomePlus,1,0,1,0,,家居plus,b3297655d4
 网络,家庭剧场,家庭剧场,2,0,2,0,,家庭剧场,75f760ab5b
 网络,家庭理财,家庭理财 (576p),1,0,1,0,,家庭理财,a5afccda7e
@@ -611,19 +610,19 @@
 网络,教育2台,教育2台,1,0,1,0,,教育2台,b9fba3dd00
 网络,教育3台,教育3台,2,0,2,0,,教育3台,e6ce8476f2
 网络,教育4台,教育4台,3,0,3,0,,教育4台,74873aa6a7
-网络,文化精品,CCTV-Culture of Quality SD (1080p),7,1,6,0,http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226981/index.m3u8,文化精品,f09fa176b9
+网络,文化精品,文化精品,7,1,6,0,http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226981/index.m3u8,文化精品,9b6c4bf361
 网络,文物宝库,文物宝库,1,0,1,0,,文物宝库,7fd04be8b7
 网络,斗鱼港剧,斗鱼港剧,2,0,2,0,,斗鱼港剧,e18cb3540f
 网络,新三国,新三国,4,0,4,0,,新三国,68f83d78ad
-网络,新动漫,新动漫,3,0,3,0,,新动漫,6daf5db265
-网络,新唐人,NTD TV Asia-Pacific,1,0,1,0,,新唐人,e4645440b7
+网络,新动漫,新动漫,3,0,3,0,,新动漫,1b6bee4a56
+网络,新唐人,新唐人,1,0,1,0,,新唐人,e4645440b7
 网络,新平电视台,新平电视台,1,0,1,0,,新平,5112d44bff
 网络,新水浒传,新水浒传,2,0,2,0,,新水浒传,e0fe02fcc7
 网络,新白娘子传奇,新白娘子传奇,4,0,4,0,,新白娘子传奇,bb286f44f3
 网络,新视觉,新视觉,8,1,7,0,http://120.76.248.139/live/bfgd/4200000249.m3u8,新视觉,6cff1c275a
 网络,新闻,央视新闻,1,0,1,0,,新闻,1040912316
 网络,新闻综合,新闻综合,2,0,2,0,,新闻综合,bb0c1401d5
-网络,无上师电视台,Supreme Master TV,1,0,1,0,,无上师,06b7b2a470
+网络,无上师电视台,无上师电视台,1,0,1,0,,无上师,06b7b2a470
 网络,无心法师,无心法师,1,0,1,0,,无心法师,1b33df3ee2
 网络,无线财经资讯台,无线财经资讯台 FHD,1,0,1,0,,无线财经资讯台,986c1a4edc
 网络,日本新闻,日本新闻,1,0,1,0,,日本新闻,a0a51b3427
@@ -756,7 +755,7 @@
 网络,百事通体育5,百事通体育5 (1080p),1,0,1,0,,百事通体育5,677895344f
 网络,百事通体育7,百事通体育7 (1080p) [Not 24/7],1,0,1,0,,百事通体育7,031730f964
 网络,睛彩广场,睛彩广场,1,0,1,0,,睛彩广场,af41556e0d
-网络,睛彩广场舞,睛彩广场舞,8,0,8,1,,睛彩广场舞,4c9d89f2bd
+网络,睛彩广场舞,睛彩广场舞,8,0,8,1,,睛彩广场舞,6d7a81a02c
 网络,睛彩竞技,睛彩竞技,3,0,3,0,,睛彩竞技,728600b956
 网络,睛彩篮球,睛彩篮球,4,0,4,0,,睛彩篮球,cc2d9a255d
 网络,睛彩青少,睛彩青少,2,0,2,0,,睛彩青少,e7fc75ec72
@@ -789,7 +788,7 @@
 网络,置业,置业 (576p),1,0,1,0,,置业,391635d6ef
 网络,美剧「解说」,美剧「解说」,1,0,1,0,,美剧「解说」,6f0457e6b5
 网络,美国之音,VoA TV China (1080p),2,0,2,0,,美国之音,4ef374a160
-网络,美好生活,Beautiful Life TV,1,1,0,0,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8,美好生活,2f7777e437
+网络,美好生活,美好生活,1,1,0,0,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8,美好生活,2f7777e437
 网络,耀才财经,耀才财经,4,0,4,0,,耀才财经,35c95770a0
 网络,耿马电视台,耿马电视台,1,0,1,0,,耿马,cea1cc072c
 网络,航海王,航海王,1,0,1,0,,航海王,e04d6d5e27
@@ -825,7 +824,7 @@
 网络,赛事睛彩篮球,赛事睛彩篮球,2,0,2,0,,赛事睛彩篮球,fb988110b7
 网络,超级体育,超级体育,4,0,4,0,,超级体育,086b9b9497
 网络,超级综艺,超级综艺,2,0,2,0,,超级综艺,ea9096e1e5
-网络,足球,足球频道,3,1,2,0,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8,足球,098e37afa2
+网络,足球,足球频道,3,1,2,0,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8,足球,079b6eea18
 网络,跳舞「其他」,跳舞「其他」,1,0,1,0,,跳舞「其他」,8ade43f4e2
 网络,车迷,车迷频道,1,0,1,0,,车迷,e4b7b6b0a2
 网络,邵氏影院,邵氏影院,3,0,3,0,,邵氏影院,93c8452f56
@@ -837,7 +836,7 @@
 网络,金庸武侠,金庸武侠,2,0,2,0,,金庸武侠,d036d6e60a
 网络,金枝欲孽,金枝欲孽,2,0,2,0,,金枝欲孽,07409de7fc
 网络,金牌综艺,金牌综艺,2,0,2,0,,金牌综艺,91a3b5fb1f
-网络,金鹰卡通,金鹰卡通,47,28,17,0,http://124.228.160.3:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0,金鹰卡通,7c8746f549
+网络,金鹰卡通,金鹰卡通,48,29,17,0,http://124.228.160.3:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0,金鹰卡通,7c8746f549
 网络,金鹰纪实,金鹰纪实,16,3,13,0,"https://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NjY0ODQzNiZ1dWlkPWU2Y2Y1ZDU2NmI5MzZhMGQxMzgzYzViM2RhM2JjOWFmLTZhMGUyNjM3JnM9NGNiOTU0MDFlMjkyNGRiZDdjM2FlNzAwZjYxMzFlOTQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYJSMPP360.m3u8",金鹰纪实,3a87077b06
 网络,鉴证实录,鉴证实录,2,0,2,0,,鉴证实录,08320a171f
 网络,铁齿铜牙纪晓岚,铁齿铜牙纪晓岚,2,0,2,0,,铁齿铜牙纪晓岚,dc26b0d6ae
