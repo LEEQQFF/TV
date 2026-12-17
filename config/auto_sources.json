@@ -1,17 +1,48 @@
 {
  "schema": 1,
- "updated": "2026-12-18T05:00:04+08:00",
+ "updated": "2026-12-18T05:40:18+08:00",
  "repos": [
   "vbskycn/iptv",
   "fanmingming/live",
   "iptv-org/iptv",
   "yuanzl77/IPTV",
+  "Guovin/iptv-api",
+  "YueChan/Live",
+  "suxuang/myIPTV",
+  "imDazui/Tvlist-awesome-m3u-m3u8",
+  "hujingguang/ChinaIPTV",
+  "YanG-1989/m3u",
+  "best-fan/iptv-sources",
+  "ssili126/tv",
+  "bestK/iptv",
+  "yuanxin69/m3u",
+  "kilvn/iptv",
+  "yifoo/autoiptv",
+  "mymsnn/DailyIPTV",
+  "akiralereal/iptv",
   "iptv-org/awesome-iptv",
   "iptv-org/epg",
   "iptv-org/database",
   "iptv-org/api",
   "yuanzl77/IPTV.git",
-  "zhimin-dev/iptv-checker"
+  "zhimin-dev/iptv-checker",
+  "Cigaras/IPTV.bundle",
+  "EvilCult/iptv-m3u-maker",
+  "BellezaEmporium/IPTV_Exception",
+  "best-fan/iptv-sources.svg",
+  "kaige-cai/live",
+  "BurningC4/Chinese-IPTV",
+  "andandroidor/ourtv",
+  "hxh19950701/WebViewTvLive",
+  "Eanya-Tonic/CCTV_Viewer",
+  "yaoxieyoulei/mytv-android",
+  "Kimentanm/aptv",
+  "4gray/iptvnator",
+  "akiralereal/iptv.git",
+  "iptv-org/epg.git",
+  "EvilCult/iptv-m3u-maker.git",
+  "EvilCult/iptv-m3u-player",
+  "SoPudge/kodi_iptv_epg"
  ],
  "entries": [
   {
@@ -3327,6 +3358,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://107.150.60.122/live/cctv16hd.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-18T05:40:18+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://107.150.60.122/live/cctv17hd.m3u8",
    "enabled": false,
    "items": 1,
@@ -3396,6 +3439,18 @@
    "name": "CCTV-1 (720p)",
    "origin_name": "CCTV-1 (720p)",
    "last_ok": "2026-12-16T07:40:53+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://107.150.60.122/live/cctv5hd.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-18T05:40:18+08:00",
    "fail_count": 0
   },
   {
@@ -3519,6 +3574,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://107.150.60.122/live/gxwshd.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-18T05:40:18+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://107.150.60.122/live/gzwshd.m3u8",
    "enabled": false,
    "items": 1,
@@ -3552,6 +3619,18 @@
    "name": "CCTV1",
    "origin_name": "CCTV1",
    "last_ok": "2026-12-11T07:38:52+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://107.150.60.122/live/hewshd.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-18T05:40:18+08:00",
    "fail_count": 0
   },
   {
@@ -3756,6 +3835,18 @@
    "name": "CCTV-1 (720p)",
    "origin_name": "CCTV-1 (720p)",
    "last_ok": "2026-12-17T06:43:43+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://107.150.60.122/live/zjwshd.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-18T05:40:18+08:00",
    "fail_count": 0
   },
   {
