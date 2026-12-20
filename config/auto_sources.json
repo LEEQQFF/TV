@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21T04:27:00+08:00",
+ "updated": "2026-12-21T05:24:15+08:00",
  "repos": [
   "vbskycn/iptv",
   "fanmingming/live",
@@ -3358,6 +3358,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://107.150.60.122/live/cctv164k.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-21T05:24:15+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://107.150.60.122/live/cctv16hd.m3u8",
    "enabled": false,
    "items": 1,
@@ -3643,6 +3655,18 @@
    "name": "CCTV1",
    "origin_name": "CCTV1",
    "last_ok": "2026-12-18T05:40:18+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://107.150.60.122/live/hljwshd.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "CCTV1",
+   "origin_name": "CCTV1",
+   "last_ok": "2026-12-21T05:24:15+08:00",
    "fail_count": 0
   },
   {
