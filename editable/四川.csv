@@ -24,7 +24,7 @@
 四川,四川文化旅游,四川文化旅游,2,0,2,0,,四川文化旅游,58b158ad2f
 四川,四川新闻,四川新闻,2,0,2,0,,四川新闻,ff4997d585
 四川,四川·甘孜综合,四川·甘孜综合HD,1,0,1,0,,四川甘孜综合,dcb6968457
-四川,四川科教,四川科教,5,1,4,0,http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8,四川科教,3c610e0844
+四川,四川科教,四川科教,5,1,4,0,http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8,四川科教,7a5c7b12be
 四川,四川经济,四川经济,2,0,2,0,,四川经济,a3110c0e2c
 四川,四川·雅安公共,四川·雅安公共HD,2,0,2,0,,四川雅安公共,226b9d6973
 四川,四川·雅安新闻,四川·雅安新闻HD,1,0,1,0,,四川雅安新闻,6858fc8f19
@@ -32,7 +32,7 @@
 四川,夹江新闻综合,夹江新闻综合,1,1,0,0,http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd,夹江新闻综合,d6b4e7853c
 四川,广元公共,广元公共,1,0,1,0,,广元公共,4604976fec
 四川,广元综合,广元综合,3,1,2,0,https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8,广元综合,bca1dd4d4c
-四川,广安公共,广安公共,2,2,0,0,http://live1.gatv.com.cn:85/live/GGPD.m3u8,广安公共,605ab2c1a6
+四川,广安公共,广安公共,2,2,0,0,http://live1.gatv.com.cn:85/live/GGPD.m3u8,广安公共,8a06b42da5
 四川,德阳公共,德阳公共,1,0,1,0,,德阳公共,53f506e4c7
 四川,德阳新闻综合,德阳新闻综合,4,0,4,0,,德阳新闻综合,4d97c8f8f3
 四川,成都公共,成都公共,2,0,2,0,,成都公共,fe6df6be8c
@@ -42,14 +42,13 @@
 四川,成都经济资讯,成都经济资讯,2,0,2,0,,成都经济资讯,54304eb85d
 四川,成都都市生活,成都都市生活,2,0,2,0,,成都都市生活,996420338c
 四川,攀枝花新闻综合,攀枝花新闻综合,1,0,1,0,,攀枝花新闻综合,e18f50a4aa
-四川,旺苍新闻综合,旺苍新闻综合,1,1,0,0,http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8,旺苍新闻综合,35bd26c1e9
+四川,旺苍新闻综合,旺苍新闻综合,2,2,0,0,http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD],旺苍新闻综合,35bd26c1e9
 四川,昭化综合,昭化综合,1,0,1,0,,昭化综合,efb0ca994d
 四川,朝天综合,朝天综合,1,1,0,0,https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8,朝天综合,bfa93697a8
-四川,松潘新闻综合,松潘新闻综合,1,1,0,0,http://live.spccmc.com:90/live/spxwzh.m3u8,松潘新闻综合,fe54ab17e7
 四川,汉源综合,汉源综合,1,0,1,0,,汉源综合,3cfa670256
-四川,汶川新闻综合,汶川新闻综合,2,2,0,0,http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd,汶川新闻综合,02631d252a
+四川,汶川新闻综合,汶川新闻综合,2,2,0,0,http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd,汶川新闻综合,a713a886dd
 四川,沙湾融媒,沙湾融媒,1,0,1,0,,沙湾融媒,629039bb16
-四川,泸县新闻综合,泸县新闻综合,3,2,1,0,http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8,泸县新闻综合,038b94dec6
+四川,泸县新闻综合,泸县新闻综合,3,2,1,0,http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8,泸县新闻综合,0a2399c371
 四川,泸州新闻综合,泸州新闻综合,1,0,1,0,,泸州新闻综合,2f171a84b8
 四川,甘孜综合,甘孜综合,1,0,1,0,,甘孜综合,5a8726d3a6
 四川,筠连综合,筠连综合,1,0,1,0,,筠连综合,82682f83da
@@ -57,7 +56,7 @@
 四川,绵阳综合,绵阳综合,1,0,1,0,,绵阳综合,e90dae7534
 四川,荥经综合,荥经综合,1,0,1,0,,荥经综合,f96d2eb7b1
 四川,金川乡村,金川乡村,1,1,0,0,http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd,金川乡村,a7a204bc41
-四川,金川新闻综合,金川新闻综合,2,1,1,0,http://139.203.180.9:90/live/zhxw.m3u8,金川新闻综合,9343e2aac0
+四川,金川新闻综合,金川新闻综合,2,1,1,0,http://139.203.180.9:90/live/zhxw.m3u8,金川新闻综合,0c22b3acee
 四川,雅安新闻综合,雅安新闻综合,1,0,1,0,,雅安新闻综合,4db03dcf00
 四川,青川综合,青川综合,1,1,0,0,http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8,青川综合,c5967b8fd1
 四川,青神综合,青神综合,1,0,1,0,,青神综合,30ede29427
