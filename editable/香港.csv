@@ -8,7 +8,7 @@
 香港,now新闻,NOW NEWS,1,0,1,0,,now新闻,64d31dd7be
 香港,RHK 31,RHK 31,1,0,1,0,,rhk31,8ea1af206b
 香港,RHK 32,RHK 32,1,0,1,0,,rhk32,a072b3f3fc
-香港,TVBS,TVBS新闻台,5,2,3,0,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8,tvbs,30a31ce831
+香港,TVBS,TVBS新闻台,5,2,3,0,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8,tvbs,30a31ce831
 香港,TVB翡翠,TVB Plus,14,2,12,0,http://r.jdshipin.com/ndGgS,tvb翡翠,1826932934
 香港,Viu6,Viu6,1,0,1,0,,viu6,28c23177bf
 香港,ViuTV,ViuTV,7,0,7,0,,viutv,5a0e4a05cc
@@ -33,7 +33,7 @@
 香港,港台电视新闻,港台電視新聞直播,2,0,2,0,,港台电视新闻,e6f96971b8
 香港,特种兵之火凤凰,特种兵之火凤凰,2,0,2,0,,特种兵之火凤凰,9faa53cb92
 香港,翡翠剧集台,翡翠剧集台(北美),1,0,1,0,,翡翠剧集台,383ea30794
-香港,翡翠台,翡翠台,22,2,20,0,http://php.jdshipin.com:8880/TVOD/iptv.php?id=as,翡翠台,e6b5dbe03d
+香港,翡翠台,翡翠台,22,2,20,0,http://r.jdshipin.com/62WM7,翡翠台,e6b5dbe03d
 香港,翡翠综合台,翡翠综合台(北美),1,0,1,0,,翡翠综合台,94697437a9
 香港,香港国际财经,香港国际财经 FHD,1,0,1,0,,香港国际财经,99299bee4f
 香港,香港开电视,香港开电视,1,0,1,0,,香港开电视,631795ec35
