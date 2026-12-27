@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:20:45+08:00",
+ "updated": "2026-12-27T09:45:16+08:00",
  "mode": "full",
  "repos": [
   "vbskycn/iptv",
@@ -26,71 +26,25 @@
   "iptv-org/epg",
   "iptv-org/database",
   "iptv-org/api",
-  "yuanzl77/IPTV.git",
-  "zhimin-dev/iptv-checker",
   "Cigaras/IPTV.bundle",
   "EvilCult/iptv-m3u-maker",
-  "BellezaEmporium/IPTV_Exception",
   "best-fan/iptv-sources.svg",
   "kaige-cai/live",
   "BurningC4/Chinese-IPTV",
-  "andandroidor/ourtv",
-  "hxh19950701/WebViewTvLive",
-  "Eanya-Tonic/CCTV_Viewer",
-  "yaoxieyoulei/mytv-android",
-  "Kimentanm/aptv",
-  "4gray/iptvnator",
-  "akiralereal/iptv.git",
-  "iptv-org/epg.git",
   "EvilCult/iptv-m3u-maker.git",
   "EvilCult/iptv-m3u-player",
   "SoPudge/kodi_iptv_epg"
  ],
- "candidates": 16425,
+ "candidates": 6663,
  "stream_candidates": 0,
  "validated": 100,
  "valid": 0,
  "repaired": [],
  "fail_samples": [
   {
-   "url": "http://02e4.vp9.tv/chn/tdayt/v.m3u8",
-   "reason": "ConnectionError",
-   "from_repo": "yuanxin69/m3u"
-  },
-  {
-   "url": "http://1.197.88.197:1935/live1/mp4:ch1-500k/playlist.m3u8",
-   "reason": "ConnectTimeout",
-   "from_repo": "imDazui/Tvlist-awesome-m3u-m3u8"
-  },
-  {
-   "url": "http://1.245.74.5:1935/live/tv/.m3u8",
-   "reason": "ConnectTimeout",
-   "from_repo": "kaige-cai/live"
-  },
-  {
-   "url": "http://1.31.80.38:180/livestream0/playlist.m3u8",
-   "reason": "ConnectTimeout",
-   "from_repo": "imDazui/Tvlist-awesome-m3u-m3u8"
-  },
-  {
-   "url": "http://1.31.80.38:180/livestream3/playlist.m3u8",
-   "reason": "ConnectTimeout",
-   "from_repo": "imDazui/Tvlist-awesome-m3u-m3u8"
-  },
-  {
    "url": "http://103.233.191.134:1935/ch1/ch1.live/playlist.m3u8",
    "reason": "ConnectTimeout",
    "from_repo": "suxuang/myIPTV"
-  },
-  {
-   "url": "http://106.120.175.80:55336/tslive/c20_lb_dianying_high_t10/c20_lb_dianying_high_t10.m3u8",
-   "reason": "ConnectTimeout",
-   "from_repo": "yuanxin69/m3u"
-  },
-  {
-   "url": "http://106.36.45.37/live.aishang.ctlcdn.com/00000110240089_1/encoder/0/playlist.m3u8?CONTENTID=",
-   "reason": "ConnectTimeout",
-   "from_repo": "yuanxin69/m3u"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
@@ -199,6 +153,41 @@
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectionError",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectionError",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectionError",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectionError",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectionError",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectionError",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "reason": "ConnectionError",
+   "from_repo": "ssili126/tv"
+  },
+  {
+   "url": "http://106.46.114.47:8011/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0",
    "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   }
