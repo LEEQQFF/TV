@@ -41,7 +41,7 @@
 网络,2021年春晚,2021年春晚,1,0,1,0,,2021年春晚,420dc67f25
 网络,2022年春晚,2022年春晚,1,0,1,0,,2022年春晚,f94d273478
 网络,2023年春晚,2023年春晚,1,0,1,0,,2023年春晚,0734dc40f2
-网络,2024年春晚,2024年春晚,1,1,0,0,https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8,2024年春晚,53931924f3
+网络,2024年春晚,2024年春晚,1,0,1,0,,2024年春晚,53931924f3
 网络,2025年春晚,2025年春晚,2,0,2,0,,2025年春晚,f58b54aba0
 网络,28AI智慧赛马,28 AI 智慧賽馬,1,0,1,0,,28ai智慧赛马,3d480d858e
 网络,4K花园,4K花园,2,0,2,0,,4k花园,107548755d
@@ -97,7 +97,7 @@
 网络,France 24 English,France 24 English,1,0,1,0,,france24english,f2bedb6484
 网络,France 24 Français,France 24 Français,1,1,0,0,https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8,france24français,52463512ba
 网络,GB News,GB News,1,0,1,0,,gbnews,b73aa5d1fa
-网络,GOOD TV,GOOD TV真理台,2,0,2,0,,goodtv,fc7c118601
+网络,GOOD TV,GOOD TV,2,0,2,0,,goodtv,fc7c118601
 网络,HBO SIG,HBO SIG,1,0,1,0,,hbosig,e9cf3d800f
 网络,HOME4K,HOME4K,1,0,1,0,,home4k,d7af1b9521
 网络,IHOT爱世界,IHOT爱世界,2,0,2,0,,ihot爱世界,05650df264
@@ -589,7 +589,7 @@
 网络,康熙王朝,康熙王朝,2,0,2,0,,康熙王朝,f527dcda5d
 网络,延禧攻略,延禧攻略,2,0,2,0,,延禧攻略,caff212f97
 网络,弈坛春秋,弈坛春秋 (576p),1,0,1,0,,弈坛春秋,2aa7763cf2
-网络,彭博,Bloomberg Originals,3,2,1,0,https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EUTVqvs-700-1_live.m3u8,彭博,4593ca3da3
+网络,彭博,Bloomberg Originals,3,2,1,0,https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EUTVqvs-1000-1_live.m3u8,彭博,4593ca3da3
 网络,彭博亚洲,Bloomberg Asia,1,0,1,0,,彭博亚洲,831a019d68
 网络,德国之声,DW,3,0,3,0,,德国之声,9b65dc5b70
 网络,快乐垂钓,快乐垂钓,6,0,6,0,,快乐垂钓,b81d37fd08
@@ -614,7 +614,7 @@
 网络,文物宝库,文物宝库,1,0,1,0,,文物宝库,7fd04be8b7
 网络,斗鱼港剧,斗鱼港剧,2,0,2,0,,斗鱼港剧,e18cb3540f
 网络,新三国,新三国,4,0,4,0,,新三国,68f83d78ad
-网络,新动漫,新动漫,3,0,3,0,,新动漫,1b6bee4a56
+网络,新动漫,新动漫,3,0,3,0,,新动漫,6daf5db265
 网络,新唐人,新唐人,1,0,1,0,,新唐人,e4645440b7
 网络,新平电视台,新平电视台,1,0,1,0,,新平,5112d44bff
 网络,新水浒传,新水浒传,2,0,2,0,,新水浒传,e0fe02fcc7
@@ -755,7 +755,7 @@
 网络,百事通体育5,百事通体育5 (1080p),1,0,1,0,,百事通体育5,677895344f
 网络,百事通体育7,百事通体育7 (1080p) [Not 24/7],1,0,1,0,,百事通体育7,031730f964
 网络,睛彩广场,睛彩广场,1,0,1,0,,睛彩广场,af41556e0d
-网络,睛彩广场舞,睛彩广场舞,8,0,8,1,,睛彩广场舞,6d7a81a02c
+网络,睛彩广场舞,睛彩广场舞,8,0,8,1,,睛彩广场舞,4c9d89f2bd
 网络,睛彩竞技,睛彩竞技,3,0,3,0,,睛彩竞技,728600b956
 网络,睛彩篮球,睛彩篮球,4,0,4,0,,睛彩篮球,cc2d9a255d
 网络,睛彩青少,睛彩青少,2,0,2,0,,睛彩青少,e7fc75ec72
@@ -824,7 +824,7 @@
 网络,赛事睛彩篮球,赛事睛彩篮球,2,0,2,0,,赛事睛彩篮球,fb988110b7
 网络,超级体育,超级体育,4,0,4,0,,超级体育,086b9b9497
 网络,超级综艺,超级综艺,2,0,2,0,,超级综艺,ea9096e1e5
-网络,足球,足球频道,3,0,3,0,,足球,079b6eea18
+网络,足球,足球频道,3,0,3,0,,足球,098e37afa2
 网络,跳舞「其他」,跳舞「其他」,1,0,1,0,,跳舞「其他」,8ade43f4e2
 网络,车迷,车迷频道,1,0,1,0,,车迷,e4b7b6b0a2
 网络,邵氏影院,邵氏影院,3,0,3,0,,邵氏影院,93c8452f56
@@ -836,7 +836,7 @@
 网络,金庸武侠,金庸武侠,2,0,2,0,,金庸武侠,d036d6e60a
 网络,金枝欲孽,金枝欲孽,2,0,2,0,,金枝欲孽,07409de7fc
 网络,金牌综艺,金牌综艺,2,0,2,0,,金牌综艺,91a3b5fb1f
-网络,金鹰卡通,金鹰卡通,122,3,106,0,"http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NzcyNDUxJnV1aWQ9ZWNmNGEzNzNkYTM3ZTZjY2U4MTc5NGU4MDBmYWUwMDItNmEwZTI2Mzcmcz1mNjc0MzFmODg5ZmViMjJhYzJlYjcwNmM5YTdlM2Y5NCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8",金鹰卡通,7c8746f549
+网络,金鹰卡通,金鹰卡通,123,3,107,0,http://124.228.160.201:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0,金鹰卡通,7c8746f549
 网络,金鹰纪实,金鹰纪实,28,0,28,0,,金鹰纪实,3a87077b06
 网络,鉴证实录,鉴证实录,2,0,2,0,,鉴证实录,08320a171f
 网络,铁齿铜牙纪晓岚,铁齿铜牙纪晓岚,2,0,2,0,,铁齿铜牙纪晓岚,dc26b0d6ae
