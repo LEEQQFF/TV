@@ -1,9 +1,9 @@
 ﻿分组,频道名称-维护,频道名称-源名,线路数,存活,失效,官方,最佳线路,ID,UID
 山东,QTV-1,QTV-1,2,1,1,0,http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8,qtv1,c2f7df38c2
-山东,QTV-2,QTV-2,1,1,0,0,http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8,qtv2,babf4fd0b0
+山东,QTV-2,QTV-2,1,0,1,0,,qtv2,babf4fd0b0
 山东,QTV-3,QTV-3,2,1,1,0,http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8,qtv3,bd7e5a24fb
-山东,QTV-4,QTV-4,2,1,1,0,http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8,qtv4,6520e39809
-山东,QTV-5,QTV-5,1,1,0,0,http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8,qtv5,5ef05999d1
+山东,QTV-4,QTV-4,2,0,2,0,,qtv4,6520e39809
+山东,QTV-5,QTV-5,1,0,1,0,,qtv5,5ef05999d1
 山东,QTV-6,QTV-6,2,1,1,0,http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8,qtv6,32188a4f74
 山东,山东·东阿新闻F,山东·东阿新闻FHD,1,0,1,0,,山东东阿新闻f,0f793e3a93
 山东,山东·东阿综艺F,山东·东阿综艺FHD,1,0,1,0,,山东东阿综艺f,e8ce7490a8
